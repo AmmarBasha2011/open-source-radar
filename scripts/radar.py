@@ -2312,7 +2312,8 @@ def render_sitemap(
     """Write site/sitemap.xml: the home page, the feed index and one beginner search per language.
 
     Only languages that currently have beginner issues are listed, so search engines never
-    land on an empty filtered view.
+    land on an empty filtered view. Every URL gets the run date as lastmod, except archived
+    stats months (stats_months maps month to snapshot date), which never change after they are taken.
     """
     lastmod = generated_at[:10]
     urls = [(loc, lastmod) for loc in (SITE_URL, f"{SITE_URL}first-pr/", f"{SITE_URL}feeds/")]

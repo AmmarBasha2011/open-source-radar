@@ -3255,6 +3255,9 @@ class StatsArchiveTests(unittest.TestCase):
         october = [{"repo": "a/b", "level": "beginner", "created": "2026-10-01"}]
         with tempfile.TemporaryDirectory() as tmp, patch.object(radar, "ROOT", Path(tmp)):
             radar.render_stats_page(repositories, october, "2026-10-03T10:00:00Z")
+            # A later run in the same month must not move October's date: the first snapshot is kept.
+            radar.render_stats_page(repositories, october, "2026-10-25T10:00:00Z")
+            radar.render_stats_page(repositories, october, "2026-11-02T23:30:00+00:00")
             months = radar.render_stats_archive()
             radar.render_sitemap([], "2026-11-20T10:00:00Z", stats=True, stats_months=months)
             root = ET.parse(Path(tmp) / "site" / "sitemap.xml").getroot()
@@ -3262,6 +3265,8 @@ class StatsArchiveTests(unittest.TestCase):
         lastmods = {url.find("s:loc", ns).text: url.find("s:lastmod", ns).text for url in root.findall("s:url", ns)}
         # A finished month keeps the day its snapshot was taken, not the day of this run.
         self.assertEqual(lastmods[f"{radar.SITE_URL}stats/2026-10/"], "2026-10-03")
+        self.assertEqual(lastmods[f"{radar.SITE_URL}stats/2026-11/"], "2026-11-02")
+        self.assertEqual(months, {"2026-10": "2026-10-03", "2026-11": "2026-11-02"})
         # Everything that does change on a run keeps the run date.
         self.assertEqual(lastmods[radar.SITE_URL], "2026-11-20")
         self.assertEqual(lastmods[f"{radar.SITE_URL}stats/"], "2026-11-20")
