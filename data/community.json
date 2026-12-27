@@ -1,7 +1,7 @@
 {
  "about": "People with commits on Radar's default branch, from the GitHub API. 'photo' lists accounts whose avatar is a photo of a person (checked by eye), so the home page crowd shows real faces; everyone appears in the full wall.",
  "source": "https://api.github.com/repos/TanbirRamim/open-source-radar/contributors",
- "checked": "2026-12-26",
+ "checked": "2026-12-27",
  "owner": "TanbirRamim",
  "repo": "https://github.com/TanbirRamim/open-source-radar",
  "photo": [
@@ -127,6 +127,11 @@
    "avatar": "https://avatars.githubusercontent.com/u/181442928?v=4"
   },
   {
+   "login": "badrisatyam1-ctrl",
+   "contributions": 4,
+   "avatar": "https://avatars.githubusercontent.com/u/240858953?v=4"
+  },
+  {
    "login": "dbdefault",
    "contributions": 4,
    "avatar": "https://avatars.githubusercontent.com/u/246079841?v=4"
@@ -152,9 +157,9 @@
    "avatar": "https://avatars.githubusercontent.com/u/130629672?v=4"
   },
   {
-   "login": "badrisatyam1-ctrl",
+   "login": "AmmarBasha2011",
    "contributions": 3,
-   "avatar": "https://avatars.githubusercontent.com/u/240858953?v=4"
+   "avatar": "https://avatars.githubusercontent.com/u/195386351?v=4"
   },
   {
    "login": "divejikan-yuvarajah",
@@ -222,11 +227,6 @@
    "avatar": "https://avatars.githubusercontent.com/u/71378420?v=4"
   },
   {
-   "login": "AmmarBasha2011",
-   "contributions": 2,
-   "avatar": "https://avatars.githubusercontent.com/u/195386351?v=4"
-  },
-  {
    "login": "atom2558",
    "contributions": 2,
    "avatar": "https://avatars.githubusercontent.com/u/172835377?v=4"
@@ -260,6 +260,11 @@
    "login": "EngAbdalrhman",
    "contributions": 2,
    "avatar": "https://avatars.githubusercontent.com/u/60577287?v=4"
+  },
+  {
+   "login": "eshwarigs",
+   "contributions": 2,
+   "avatar": "https://avatars.githubusercontent.com/u/371001254?v=4"
   },
   {
    "login": "gopikrishnamahalingam",
@@ -555,11 +560,6 @@
    "login": "EricJMcDermott",
    "contributions": 1,
    "avatar": "https://avatars.githubusercontent.com/u/20500498?v=4"
-  },
-  {
-   "login": "eshwarigs",
-   "contributions": 1,
-   "avatar": "https://avatars.githubusercontent.com/u/371001254?v=4"
   },
   {
    "login": "EugeneNeverov",
@@ -942,6 +942,11 @@
    "avatar": "https://avatars.githubusercontent.com/u/275717758?v=4"
   },
   {
+   "login": "theworker02",
+   "contributions": 1,
+   "avatar": "https://avatars.githubusercontent.com/u/253028732?v=4"
+  },
+  {
    "login": "tilakraj-hub",
    "contributions": 1,
    "avatar": "https://avatars.githubusercontent.com/u/242595290?v=4"
@@ -1007,6 +1012,11 @@
    "avatar": "https://avatars.githubusercontent.com/u/285989067?v=4"
   },
   {
+   "login": "xingyueweiwei",
+   "contributions": 1,
+   "avatar": "https://avatars.githubusercontent.com/u/329614481?v=4"
+  },
+  {
    "login": "yash-sharmaji",
    "contributions": 1,
    "avatar": "https://avatars.githubusercontent.com/u/231248727?v=4"
@@ -1019,29 +1029,59 @@
  ],
  "stats": {
   "source": "GitHub API, merged pull requests on TanbirRamim/open-source-radar; outside = author is not the owner or a bot",
-  "as_of": "2026-12-26",
-  "outside_contributors": 189,
-  "outside_merged_prs": 341,
-  "median_merge_minutes": 61,
-  "p75_merge_hours": 4.1,
+  "as_of": "2026-12-27",
+  "outside_contributors": 191,
+  "outside_merged_prs": 346,
+  "median_merge_minutes": 59,
+  "p75_merge_hours": 4.0,
   "p90_merge_hours": 17.6,
-  "share_merged_within_24h": 0.935,
+  "share_merged_within_24h": 0.936,
   "first_merge": "2026-09-15",
-  "last_merge": "2026-12-26",
+  "last_merge": "2026-12-27",
   "outside_merged_prs_per_month": {
    "2026-09": 6,
    "2026-10": 106,
    "2026-11": 57,
-   "2026-12": 172
+   "2026-12": 177
   },
   "new_outside_contributors_per_month": {
    "2026-09": 6,
    "2026-10": 76,
    "2026-11": 32,
-   "2026-12": 75
+   "2026-12": 77
   }
  },
  "recent_merged": [
+  {
+   "number": 1060,
+   "title": "Give documentation issues a recommendation boost Feature/ai issue recommendations",
+   "login": "eshwarigs",
+   "merged_at": "2026-12-27T15:57:04Z"
+  },
+  {
+   "number": 1061,
+   "title": "Add newcomer readiness check next to the badge builder (#1059)",
+   "login": "xingyueweiwei",
+   "merged_at": "2026-12-27T15:57:00Z"
+  },
+  {
+   "number": 1058,
+   "title": "Show maintainers how to write a first issue with a testable outcome",
+   "login": "theworker02",
+   "merged_at": "2026-12-27T11:11:54Z"
+  },
+  {
+   "number": 1057,
+   "title": "docs: a 90-minute first-PR session kit for organisers",
+   "login": "AmmarBasha2011",
+   "merged_at": "2026-12-27T10:13:53Z"
+  },
+  {
+   "number": 1056,
+   "title": "feat: deal session issues from distinct projects",
+   "login": "badrisatyam1-ctrl",
+   "merged_at": "2026-12-27T10:13:50Z"
+  },
   {
    "number": 1051,
    "title": "feat: add weekly digest page and RSS feed",
@@ -1251,36 +1291,6 @@
    "title": "docs: translate first pull request guide to Serbian",
    "login": "laozhej",
    "merged_at": "2026-12-17T09:02:05Z"
-  },
-  {
-   "number": 934,
-   "title": "docs: translate glossary to Arabic",
-   "login": "laozhej",
-   "merged_at": "2026-12-17T09:00:57Z"
-  },
-  {
-   "number": 933,
-   "title": "docs(pl): translate chapter 7 communication guide",
-   "login": "kumarayush08740-rgb",
-   "merged_at": "2026-12-17T08:57:04Z"
-  },
-  {
-   "number": 932,
-   "title": "Allow users to turn off single-character keyboard shortcuts",
-   "login": "AndresBarriosProgramacion26",
-   "merged_at": "2026-12-17T08:56:06Z"
-  },
-  {
-   "number": 931,
-   "title": "Fade visited issue links on beginner pages",
-   "login": "nishant203code",
-   "merged_at": "2026-12-17T08:54:55Z"
-  },
-  {
-   "number": 929,
-   "title": "docs(guide/he): translate glossary to Hebrew",
-   "login": "luckey8031",
-   "merged_at": "2026-12-16T18:39:38Z"
   }
  ],
  "good_first_issues": [

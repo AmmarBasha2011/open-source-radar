@@ -1,10 +1,10 @@
 # CSS issues
 
-**14** open issues (11 labeled for beginners) across **4** active CSS projects.
+**16** open issues (12 labeled for beginners) across **6** active CSS projects.
 
 [CSS quickstart](../../languages/html-css.md) · [RSS feed](https://radar.tanbirramim.com/feeds/css.xml)
 
-> Updated automatically on **2026-12-26 21:50 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-27 22:29 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -22,7 +22,9 @@
 | [\[ICON REQUEST\]: FastAPI New Icon](https://github.com/devicons/devicon/issues/2130) | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |
 | [\[ICON REQUEST\]: Fork](https://github.com/devicons/devicon/issues/2142) | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |
 | [\[ICON REQUEST\]: HyperF framework](https://github.com/devicons/devicon/issues/2284) | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |
+| [Rename our font-weight utilities](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/issues/3459) 💬 3 | [Orange-OpenSource/Orange-Boosted-Bootstrap](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap) | 229 | 🟢 beginner | 2026-12-16 | [📘 guide](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Concepts/Software Engineering](https://github.com/data-engineering-community/data-engineering-wiki/issues/102) 💬 1 | [data-engineering-community/data-engineering-wiki](https://github.com/data-engineering-community/data-engineering-wiki) | 2.1k | 🟢 beginner | 2026-12-02 | ⚠️ AI restricted · [📘 guide](https://github.com/data-engineering-community/data-engineering-wiki/blob/HEAD/CONTRIBUTING.md) |
 | [Add an OpenType Math version: Source Serif Pro Math](https://github.com/adobe-fonts/source-serif/issues/13) 💬 23 | [adobe-fonts/source-serif](https://github.com/adobe-fonts/source-serif) | 2.4k | 🟡 help wanted | 2026-09-17 |  |
 | [Cannot run "Pick and Place with MoveIt Task Constructor" tutorial with provided docker image](https://github.com/moveit/moveit2_tutorials/issues/806) 💬 3 | [moveit/moveit2_tutorials](https://github.com/moveit/moveit2_tutorials) | 393 | 🟡 help wanted | 2026-08-31 |  |
 | [MTC demo.launch.py fails: "Could not find parameter robot_description_semantic and did not receive robot_desc…](https://github.com/moveit/moveit2_tutorials/issues/713) 💬 2 | [moveit/moveit2_tutorials](https://github.com/moveit/moveit2_tutorials) | 393 | 🟡 help wanted | 2026-08-31 |  |
+| [Add option to choose thint colour for shell](https://github.com/Fabito02/ChromaLeon/issues/17) 💬 4 | [Fabito02/ChromaLeon](https://github.com/Fabito02/ChromaLeon) | 264 | 🟡 help wanted | 2026-08-03 |  |
