@@ -7,7 +7,7 @@ For a club, a class or a study group where several people open their first pull 
 Ask everyone to do this at home, not in the room:
 
 - Git installed and `git --version` working.
-- A GitHub account with a verified email. An unverified account cannot be added to a project, and the first PR is the worst time to find out.
+- A GitHub account with a verified email. GitHub won't let an unverified account create a repository, and a fork is one, so the first PR is the worst time to find out.
 - An editor they already know. The [setup chapter](../guide/02-setup.md) covers the install for each system and how to check it, so link it instead of repeating it.
 
 Bring one laptop per person and a projector or a shared screen. You need a way to show one person's terminal.
@@ -25,15 +25,16 @@ Bring one laptop per person and a projector or a shared screen. You need a way t
 
 The room is the risk: twenty-five people on one project looks like a raid to the maintainer.
 
-- One issue per person, and a different project where you can. Give each person their own filtered link, for example [Python, beginner labels](https://radar.tanbirramim.com/issues/?language=Python&level=beginner).
+- One issue per person, each from a different project. The [session page](https://radar.tanbirramim.com/session/) deals that list for you: pick the languages and the group size, then share the link so everyone sees the same list. You can print it too.
+- If you'd rather let people choose, give them a filtered list like [Python, beginner labels](https://radar.tanbirramim.com/issues/?language=Python&level=beginner) and ask them to check that nobody else in the room has picked the same project.
 - No bulk claims. Nobody claims three issues to "save" them for later.
 - If someone else takes the issue during the session, the person who lost it picks another one. Do not comment on the other PR, and do not open a second one for the same issue.
 
 ## What usually goes wrong
 
-- **A CLA bot asks for a signature.** Some projects want a contributor licence agreement before they review. Read the project's rules before the session; Radar shows them on the issue page. If it comes up, the person signs it or picks another project.
+- **A CLA bot asks for a signature.** Some projects want a contributor licence agreement before they review. Check before the session: Radar shows the rules it detects (CLA, DCO, AI policy) next to each issue. If it comes up, the person signs it or picks another project.
 - **CI waits for a maintainer.** On a first PR, many projects hold the workflow until someone approves it. Nothing is broken; say so before people start debugging a red X that is not theirs.
-- **Someone else claimed it.** See above: another issue, not another PR.
+- **Someone else claimed it.** Pick another issue. Don't open a second PR for the same one.
 - **The fork is out of date.** The branch was made from an old `main`. Sync the fork, or open a fresh branch from the current default branch.
 - **Windows line endings.** The diff shows the whole file changed. Set `core.autocrlf` or check the project's `.gitattributes` before committing.
 
