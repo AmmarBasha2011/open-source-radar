@@ -19,6 +19,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import html
+import http.client
 import json
 import os
 import re
@@ -147,7 +148,16 @@ class GitHub:
                 request.add_header("Content-Type", "application/json")
             try:
                 with urllib.request.urlopen(request, timeout=60) as response:
-                    return json.load(response)
+                    payload = response.read()
+                return json.loads(payload)
+            except http.client.IncompleteRead as error:
+                # The connection dropped mid-body: GitHub closed it before the last byte arrived.
+                # Nothing is wrong with the request, so ask again instead of failing the refresh.
+                if attempt < 5:
+                    log(f"short response ({error}), asking again")
+                    time.sleep(2**attempt)
+                    continue
+                raise RuntimeError(f"{method} {url} failed: the response was cut short ({error})") from error
             except urllib.error.HTTPError as error:
                 detail = error.read().decode(errors="replace")[:300]
                 wait = self._rate_limit_wait(error, detail)

@@ -20,8 +20,8 @@ from radar import ISSUES_PATH, SITE_URL, GitHub
 PICKS = 10
 MAX_COMMENTS = 2
 MIN_MERGE_RATE = 0.3
-REPOSITORY_ID = "R_kgDOUYgCkQ"
-CATEGORY_ID = "DIC_kwDOUYgCkc4DFgJx"  # Announcements
+REPO = os.environ.get("GITHUB_REPOSITORY", "TanbirRamim/open-source-radar")  # the repository this runs in
+CATEGORY = "Announcements"
 # Titles bots and empty templates leave behind; they make a poor first impression in a digest.
 BOT_TITLES = re.compile(r"link checker report|dependency dashboard|renovate|broken links?", re.IGNORECASE)
 
@@ -117,6 +117,34 @@ def render(picks: list[dict], payload: dict, today: dt.date) -> tuple[str, str]:
     return title, "\n".join(lines)
 
 
+def discussion_target(github: GitHub) -> tuple[str, str]:
+    """Return the repository id and the category id the digest posts into.
+
+    Both ids belong to one repository, so they are read from the repository this runs in rather than
+    hard-coded: a fork that kept the upstream ids asked GitHub to post into a repository it has no
+    write access to, and the mutation came back null with no explanation.
+    """
+    owner, _, name = REPO.partition("/")
+    query = (
+        "query($owner: String!, $name: String!) { repository(owner: $owner, name: $name) {"
+        " id hasDiscussionsEnabled discussionCategories(first: 20) { nodes { id name } } } }"
+    )
+    result = github._request(
+        "POST", "https://api.github.com/graphql", {"query": query, "variables": {"owner": owner, "name": name}}
+    )
+    repository = (result.get("data") or {}).get("repository") or {}
+    if not repository:
+        raise SystemExit(f"{REPO} was not found, so the digest has nowhere to post: {result.get('errors')}")
+    if not repository.get("hasDiscussionsEnabled"):
+        raise SystemExit(f"Discussions are disabled on {REPO}, so the digest has no category to post in.")
+    categories = (repository.get("discussionCategories") or {}).get("nodes") or []
+    for node in categories:
+        if (node.get("name") or "").lower() == CATEGORY.lower():
+            return repository["id"], node["id"]
+    names = ", ".join(node.get("name") or "?" for node in categories) or "none"
+    raise SystemExit(f"{REPO} has no {CATEGORY} discussion category (found: {names}).")
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--dry-run", action="store_true", help="print the post instead of creating it")
@@ -137,9 +165,13 @@ def main(argv: list[str] | None = None) -> int:
         " createDiscussion(input: {repositoryId: $repo, categoryId: $category, title: $title, body: $body})"
         " { discussion { url } } }"
     )
-    variables = {"repo": REPOSITORY_ID, "category": CATEGORY_ID, "title": title, "body": body}
+    repository_id, category_id = discussion_target(github)
+    variables = {"repo": repository_id, "category": category_id, "title": title, "body": body}
     result = github._request("POST", "https://api.github.com/graphql", {"query": mutation, "variables": variables})
-    print(result["data"]["createDiscussion"]["discussion"]["url"])
+    discussion = ((result.get("data") or {}).get("createDiscussion") or {}).get("discussion")
+    if not discussion:
+        raise SystemExit(f"createDiscussion returned no discussion: {result.get('errors')}")
+    print(discussion["url"])
     return 0
 
 

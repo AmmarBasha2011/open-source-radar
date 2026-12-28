@@ -18,7 +18,7 @@ from pathlib import Path
 
 from radar import API, ROOT, GitHub
 
-REPO = "TanbirRamim/open-source-radar"
+REPO = os.environ.get("GITHUB_REPOSITORY", "TanbirRamim/open-source-radar")  # the repository this runs in
 MIN_FREE = 6
 MAX_NEW = 3
 LABEL = "good first issue"
