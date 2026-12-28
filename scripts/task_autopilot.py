@@ -136,6 +136,16 @@ def plan(issues: list[dict], root: Path = ROOT) -> list[tuple[str, str]]:
     return todo[:wanted]
 
 
+def issues_enabled(github: GitHub) -> bool:
+    """Whether this repository accepts issues at all.
+
+    A fork can have Issues turned off, and then every create comes back 410. Nothing is wrong with
+    the plan in that case, so the run says so and stops instead of failing once a day.
+    """
+    repository = github._request("GET", f"{API}/repos/{REPO}")
+    return bool(repository.get("has_issues"))
+
+
 def open_issues(github: GitHub) -> list[dict]:
     issues, page = [], 1
     while True:
@@ -152,6 +162,9 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--dry-run", action="store_true", help="print what would be opened")
     args = parser.parse_args(argv)
     github = GitHub(os.environ.get("GITHUB_TOKEN", ""))
+    if not issues_enabled(github):
+        print(f"Issues are turned off on {REPO}, so there is nothing to open there.")
+        return 0
     for folder, page in plan(open_issues(github)):
         language = LANGUAGES[folder]
         title = title_for(page, language)

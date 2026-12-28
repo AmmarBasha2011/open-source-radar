@@ -46,6 +46,24 @@ class TaskAutopilotTests(unittest.TestCase):
     def tearDown(self):
         self.tmp.cleanup()
 
+    def test_a_repository_with_issues_turned_off_is_left_alone(self):
+        class NoIssues:
+            def __init__(self, token: str) -> None:
+                self.urls: list[str] = []
+
+            def _request(self, method: str, url: str, body=None):
+                self.urls.append(f"{method} {url}")
+                if method == "GET" and url.endswith(f"/repos/{ap.REPO}"):
+                    return {"has_issues": False}
+                raise AssertionError(f"unexpected call: {method} {url}")
+
+        original = ap.GitHub
+        ap.GitHub = NoIssues
+        try:
+            self.assertEqual(ap.main([]), 0)
+        finally:
+            ap.GitHub = original
+
     def test_titles(self):
         self.assertEqual(
             ap.title_for("05-first-pull-request.md", "Bengali"), "Translate chapter 5 (first pull request) to Bengali"
