@@ -1,10 +1,10 @@
 # Shell issues
 
-**85** open issues (47 labeled for beginners) across **32** active Shell projects.
+**83** open issues (46 labeled for beginners) across **30** active Shell projects.
 
 [Shell quickstart](../../languages/shell.md) · [RSS feed](https://radar.tanbirramim.com/feeds/shell.xml)
 
-> Updated automatically on **2026-12-29 02:04 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-29 14:30 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [\[BUG\] Deleting backups causes lots of errors if s3 path cleanup is slow](https://github.com/longhorn/longhorn/issues/13646) 💬 6 | [longhorn/longhorn](https://github.com/longhorn/longhorn) | 8.1k | 🟢 beginner | 2026-12-29 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/longhorn/longhorn/blob/HEAD/CONTRIBUTING.md) |
 | [App Request: dfdu](https://github.com/wimpysworld/deb-get/issues/2319) | [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get) | 1.8k | 🟢 beginner | 2026-12-28 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/wimpysworld/deb-get/blob/HEAD/CONTRIBUTING.md) |
 | [Change to Gauntlet for launcher](https://github.com/ublue-os/bluefin/issues/2816) 💬 5 | [ublue-os/bluefin](https://github.com/ublue-os/bluefin) | 2.7k | 🟡 help wanted | 2026-12-27 | 🤖 disclose AI use · [📘 guide](https://github.com/ublue-os/bluefin/blob/HEAD/CONTRIBUTING.md) |
 | [default wallpaper's season only work for users from the northen hemisphere](https://github.com/ublue-os/bluefin/issues/1594) 💬 13 | [ublue-os/bluefin](https://github.com/ublue-os/bluefin) | 2.7k | 🟡 help wanted | 2026-12-27 | 🤖 disclose AI use · [📘 guide](https://github.com/ublue-os/bluefin/blob/HEAD/CONTRIBUTING.md) |
@@ -50,7 +51,6 @@
 | [Automation for promoting changes from main to stable](https://github.com/ublue-os/aurora/issues/3390) | [ublue-os/aurora](https://github.com/ublue-os/aurora) | 871 | 🟡 help wanted | 2026-12-04 | [📘 guide](https://github.com/ublue-os/aurora/blob/HEAD/CONTRIBUTING.md) |
 | [Leaks user passwords via parameter expansion of variables in command arguments and command substitution](https://github.com/Macjutsu/super/issues/301) 💬 5 | [Macjutsu/super](https://github.com/Macjutsu/super) | 922 | 🟡 help wanted | 2026-12-01 |  |
 | [Support for devuan Linux](https://github.com/mkasberg/ghostty-ubuntu/issues/254) | [mkasberg/ghostty-ubuntu](https://github.com/mkasberg/ghostty-ubuntu) | 1.3k | 🟢 beginner | 2026-11-30 |  |
-| [\[BUG\] Deleting backups causes lots of errors if s3 path cleanup is slow](https://github.com/longhorn/longhorn/issues/13646) 💬 5 | [longhorn/longhorn](https://github.com/longhorn/longhorn) | 8.1k | 🟢 beginner | 2026-11-24 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/longhorn/longhorn/blob/HEAD/CONTRIBUTING.md) |
 | [Missing icon: IDA](https://github.com/SylEleuth/gruvbox-plus-icon-pack/issues/650) | [SylEleuth/gruvbox-plus-icon-pack](https://github.com/SylEleuth/gruvbox-plus-icon-pack) | 856 | 🟡 help wanted | 2026-11-20 |  |
 | [Missing icon: mywhoosh](https://github.com/SylEleuth/gruvbox-plus-icon-pack/issues/635) 💬 1 | [SylEleuth/gruvbox-plus-icon-pack](https://github.com/SylEleuth/gruvbox-plus-icon-pack) | 856 | 🟡 help wanted | 2026-11-18 |  |
 | [Missing icon: longshot](https://github.com/SylEleuth/gruvbox-plus-icon-pack/issues/647) | [SylEleuth/gruvbox-plus-icon-pack](https://github.com/SylEleuth/gruvbox-plus-icon-pack) | 856 | 🟡 help wanted | 2026-11-18 |  |
@@ -68,9 +68,8 @@
 | [\[App Request\] AppFlowy](https://github.com/IceWhaleTech/CasaOS-AppStore/issues/259) 💬 4 | [IceWhaleTech/CasaOS-AppStore](https://github.com/IceWhaleTech/CasaOS-AppStore) | 380 | 🟡 help wanted | 2026-10-27 | [📘 guide](https://github.com/IceWhaleTech/CasaOS-AppStore/blob/HEAD/CONTRIBUTING.md) |
 | [Spreadsheets: Insert row below](https://github.com/Euro-Office/DocumentServer/issues/225) 💬 4 | [Euro-Office/DocumentServer](https://github.com/Euro-Office/DocumentServer) | 1.9k | 🟢 beginner | 2026-10-26 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/Euro-Office/DocumentServer/blob/HEAD/CONTRIBUTING.md) |
 | [\[Swift\] Initial support](https://github.com/sublimehq/Packages/issues/3918) 💬 8 | [sublimehq/Packages](https://github.com/sublimehq/Packages) | 3k | 🟡 help wanted | 2026-10-23 |  |
-| [Protocol request: Outline (Shadowsocks / outline-ss-server + Outline SDK)](https://github.com/MotherofallVPNs/MoaV/issues/333) 💬 1 | [MotherofallVPNs/MoaV](https://github.com/MotherofallVPNs/MoaV) | 475 | 🟡 help wanted | 2026-10-21 | [📘 guide](https://github.com/MotherofallVPNs/MoaV/blob/HEAD/CONTRIBUTING.md) |
+| [Protocol request: Outline (Shadowsocks / outline-ss-server + Outline SDK)](https://github.com/MotherofallVPNs/MoaV/issues/333) 💬 1 | [MotherofallVPNs/MoaV](https://github.com/MotherofallVPNs/MoaV) | 476 | 🟡 help wanted | 2026-10-21 | [📘 guide](https://github.com/MotherofallVPNs/MoaV/blob/HEAD/CONTRIBUTING.md) |
 | [\[FEATURE\] Expose metrics of data plane's underlying components including share manager/nfs ganesha and spdk d…](https://github.com/longhorn/longhorn/issues/12046) | [longhorn/longhorn](https://github.com/longhorn/longhorn) | 8.1k | 🟡 help wanted | 2026-10-14 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/longhorn/longhorn/blob/HEAD/CONTRIBUTING.md) |
-| [Video Thumbnails Failing to Generate on NextCloud Snap](https://github.com/nextcloud-snap/nextcloud-snap/issues/1327) 💬 61 | [nextcloud-snap/nextcloud-snap](https://github.com/nextcloud-snap/nextcloud-snap) | 1.8k | 🟡 help wanted | 2026-10-08 | [📘 guide](https://github.com/nextcloud-snap/nextcloud-snap/blob/HEAD/CONTRIBUTING.md) |
 | [add documentation to build lunatik on-tree using make menuconfig](https://github.com/luainkernel/lunatik/issues/413) | [luainkernel/lunatik](https://github.com/luainkernel/lunatik) | 614 | 🟢 beginner | 2026-10-07 |  |
 | [add a maintainers/contributors section on README.md](https://github.com/luainkernel/lunatik/issues/409) | [luainkernel/lunatik](https://github.com/luainkernel/lunatik) | 614 | 🟢 beginner | 2026-10-07 |  |
 | [\[BUG\] Backup engine SIGSEGV on aarch64 with 16K page size kernel (Fedora Asahi Remix / Apple Silicon) — v1.11…](https://github.com/longhorn/longhorn/issues/12929) 💬 3 | [longhorn/longhorn](https://github.com/longhorn/longhorn) | 8.1k | 🟡 help wanted | 2026-10-04 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/longhorn/longhorn/blob/HEAD/CONTRIBUTING.md) |
@@ -89,8 +88,7 @@
 | [Caching for spaceship::upsearch](https://github.com/spaceship-prompt/spaceship-prompt/issues/1234) | [spaceship-prompt/spaceship-prompt](https://github.com/spaceship-prompt/spaceship-prompt) | 20.6k | 🟢 beginner | 2026-08-15 | [📘 guide](https://github.com/spaceship-prompt/spaceship-prompt/blob/HEAD/CONTRIBUTING.md) |
 | [VARA HF not working on fresh install](https://github.com/Botspot/pi-apps/issues/2757) 💬 13 | [Botspot/pi-apps](https://github.com/Botspot/pi-apps) | 2.9k | 🟡 help wanted | 2026-08-14 | [📘 guide](https://github.com/Botspot/pi-apps/blob/HEAD/CONTRIBUTING.md) |
 | [Missing icon: Psychonauts 2](https://github.com/SylEleuth/gruvbox-plus-icon-pack/issues/350) 💬 3 | [SylEleuth/gruvbox-plus-icon-pack](https://github.com/SylEleuth/gruvbox-plus-icon-pack) | 856 | 🟡 help wanted | 2026-08-12 |  |
-| [\[Protocol\] Add Sentinel dVPN integration](https://github.com/MotherofallVPNs/MoaV/issues/36) 💬 2 | [MotherofallVPNs/MoaV](https://github.com/MotherofallVPNs/MoaV) | 475 | 🟡 help wanted | 2026-08-11 | [📘 guide](https://github.com/MotherofallVPNs/MoaV/blob/HEAD/CONTRIBUTING.md) |
-| [Thank you for this awesome project](https://github.com/Frogging-Family/linux-tkg/issues/262) 💬 2 | [Frogging-Family/linux-tkg](https://github.com/Frogging-Family/linux-tkg) | 1.6k | 🟢 beginner | 2026-08-09 |  |
+| [\[Protocol\] Add Sentinel dVPN integration](https://github.com/MotherofallVPNs/MoaV/issues/36) 💬 2 | [MotherofallVPNs/MoaV](https://github.com/MotherofallVPNs/MoaV) | 476 | 🟡 help wanted | 2026-08-11 | [📘 guide](https://github.com/MotherofallVPNs/MoaV/blob/HEAD/CONTRIBUTING.md) |
 | [Support fetching world and other init data from S3](https://github.com/itzg/docker-minecraft-server/issues/4006) 💬 1 | [itzg/docker-minecraft-server](https://github.com/itzg/docker-minecraft-server) | 14.7k | 🟡 help wanted | 2026-08-01 | 🤖 disclose AI use · [📘 guide](https://github.com/itzg/docker-minecraft-server/blob/HEAD/CONTRIBUTING.md) |
 | [Filament runout issue](https://github.com/OpenNeptune3D/OpenNept4une/issues/252) 💬 10 | [OpenNeptune3D/OpenNept4une](https://github.com/OpenNeptune3D/OpenNept4une) | 705 | 🟡 help wanted | 2026-07-26 |  |
 | [Emulation check for CVE-2026-24061 – GNU InetUtils telnetd Authentication Bypass Vulnerability](https://github.com/e-m-b-a/emba/issues/1905) 💬 1 | [e-m-b-a/emba](https://github.com/e-m-b-a/emba) | 3.8k | 🟢 beginner | 2026-07-23 | [📘 guide](https://github.com/e-m-b-a/emba/blob/HEAD/CONTRIBUTING.md) |

@@ -1,10 +1,10 @@
 # Julia issues
 
-**44** open issues (26 labeled for beginners) across **13** active Julia projects.
+**53** open issues (28 labeled for beginners) across **13** active Julia projects.
 
 [Julia quickstart](../../languages/julia.md) · [RSS feed](https://radar.tanbirramim.com/feeds/julia.xml)
 
-> Updated automatically on **2026-12-29 02:04 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-29 14:30 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,10 +12,19 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Ambiguous methods for operations involving 'DynamicQuantities.Quantity' and 'Num'](https://github.com/SciML/ModelingToolkit.jl/issues/2628) 💬 2 | [SciML/ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl) | 1.7k | 🟢 beginner | 2026-12-29 | [📘 guide](https://github.com/SciML/ModelingToolkit.jl/blob/HEAD/CONTRIBUTING.md) |
+| [Examples of non-ideal unit validation](https://github.com/SciML/ModelingToolkit.jl/issues/3824) 💬 3 | [SciML/ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl) | 1.7k | 🟡 help wanted | 2026-12-29 | [📘 guide](https://github.com/SciML/ModelingToolkit.jl/blob/HEAD/CONTRIBUTING.md) |
+| [Constant parameters in ODEProblem hurt optimization time](https://github.com/SciML/ModelingToolkit.jl/issues/3792) 💬 5 | [SciML/ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl) | 1.7k | 🟡 help wanted | 2026-12-29 | [📘 guide](https://github.com/SciML/ModelingToolkit.jl/blob/HEAD/CONTRIBUTING.md) |
+| [Observeds that are updated by a callback cannot be symbolically indexed](https://github.com/SciML/ModelingToolkit.jl/issues/3515) 💬 2 | [SciML/ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl) | 1.7k | 🟡 help wanted | 2026-12-29 | [📘 guide](https://github.com/SciML/ModelingToolkit.jl/blob/HEAD/CONTRIBUTING.md) |
+| [Discrete-time variables are forced to 'Float64'](https://github.com/SciML/ModelingToolkit.jl/issues/3501) 💬 2 | [SciML/ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl) | 1.7k | 🟡 help wanted | 2026-12-29 | [📘 guide](https://github.com/SciML/ModelingToolkit.jl/blob/HEAD/CONTRIBUTING.md) |
+| [Issue involving SDEs, substitution, and custom parameter type](https://github.com/SciML/ModelingToolkit.jl/issues/4025) 💬 5 | [SciML/ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl) | 1.7k | 🟡 help wanted | 2026-12-29 | [📘 guide](https://github.com/SciML/ModelingToolkit.jl/blob/HEAD/CONTRIBUTING.md) |
+| [Unnecessary heap allocations in ODE function](https://github.com/SciML/ModelingToolkit.jl/issues/4336) 💬 2 | [SciML/ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl) | 1.7k | 🟡 help wanted | 2026-12-29 | [📘 guide](https://github.com/SciML/ModelingToolkit.jl/blob/HEAD/CONTRIBUTING.md) |
+| [Passing a matrix as the parameter of a model using @mtkmodel macro fails](https://github.com/SciML/ModelingToolkit.jl/issues/2691) 💬 2 | [SciML/ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl) | 1.7k | 🟢 beginner | 2026-12-29 | [📘 guide](https://github.com/SciML/ModelingToolkit.jl/blob/HEAD/CONTRIBUTING.md) |
+| [InexactError (Int64 overflow) in expand()](https://github.com/JuliaSymbolics/Symbolics.jl/issues/202) 💬 3 | [JuliaSymbolics/Symbolics.jl](https://github.com/JuliaSymbolics/Symbolics.jl) | 1.5k | 🟡 help wanted | 2026-12-29 |  |
 | [Vector valued DataInterpolations.jl interpolation causes indexing failure in MTK equation](https://github.com/SciML/ModelingToolkit.jl/issues/3341) 💬 3 | [SciML/ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl) | 1.7k | 🟡 help wanted | 2026-12-28 | [📘 guide](https://github.com/SciML/ModelingToolkit.jl/blob/HEAD/CONTRIBUTING.md) |
 | ['@mtkmodel' macro requires imports from MTK](https://github.com/SciML/ModelingToolkit.jl/issues/3640) 💬 2 | [SciML/ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl) | 1.7k | 🟢 beginner | 2026-12-28 | [📘 guide](https://github.com/SciML/ModelingToolkit.jl/blob/HEAD/CONTRIBUTING.md) |
-| [Preserve BigFloat precision through second-order cispi expansion](https://github.com/JuliaSymbolics/Symbolics.jl/issues/2287) | [JuliaSymbolics/Symbolics.jl](https://github.com/JuliaSymbolics/Symbolics.jl) | 1.6k | 🟢 beginner | 2026-12-28 |  |
-| [Preserve concrete symbolic phase result types in derivative rules](https://github.com/JuliaSymbolics/Symbolics.jl/issues/2288) | [JuliaSymbolics/Symbolics.jl](https://github.com/JuliaSymbolics/Symbolics.jl) | 1.6k | 🟢 beginner | 2026-12-28 |  |
+| [Preserve BigFloat precision through second-order cispi expansion](https://github.com/JuliaSymbolics/Symbolics.jl/issues/2287) | [JuliaSymbolics/Symbolics.jl](https://github.com/JuliaSymbolics/Symbolics.jl) | 1.5k | 🟢 beginner | 2026-12-28 |  |
+| [Preserve concrete symbolic phase result types in derivative rules](https://github.com/JuliaSymbolics/Symbolics.jl/issues/2288) | [JuliaSymbolics/Symbolics.jl](https://github.com/JuliaSymbolics/Symbolics.jl) | 1.5k | 🟢 beginner | 2026-12-28 |  |
 | [Bad data in 'sol\[:var\]' after 'PresetTimeCallback'](https://github.com/SciML/ModelingToolkit.jl/issues/4073) 💬 4 | [SciML/ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl) | 1.7k | 🟡 help wanted | 2026-12-27 | [📘 guide](https://github.com/SciML/ModelingToolkit.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Interface tests fail on 'JLArrays.JLArray' in 'test/helpers/device_generic.jl'](https://github.com/SciML/NeuralPDE.jl/issues/1317) 💬 1 | [SciML/NeuralPDE.jl](https://github.com/SciML/NeuralPDE.jl) | 1.2k | 🟡 help wanted | 2026-12-26 |  |
 | [Documentation build fails in 'docs/src/tutorials/pdesystem.md:174-194'](https://github.com/SciML/NeuralPDE.jl/issues/1318) 💬 1 | [SciML/NeuralPDE.jl](https://github.com/SciML/NeuralPDE.jl) | 1.2k | 🟢 beginner | 2026-12-26 |  |
@@ -25,7 +34,7 @@
 | [Strip zygote frames from mutation error stack trace](https://github.com/FluxML/Zygote.jl/issues/1501) 💬 2 | [FluxML/Zygote.jl](https://github.com/FluxML/Zygote.jl) | 1.6k | 🟡 help wanted | 2026-12-25 |  |
 | [Add devdocs for important internal functions](https://github.com/FluxML/Zygote.jl/issues/1274) 💬 3 | [FluxML/Zygote.jl](https://github.com/FluxML/Zygote.jl) | 1.6k | 🟢 beginner | 2026-12-25 |  |
 | [Check Float32 restart queues and backward iteration in ARKODE and IDA](https://github.com/SciML/Sundials.jl/issues/610) 💬 1 | [SciML/Sundials.jl](https://github.com/SciML/Sundials.jl) | 217 | 🟡 help wanted | 2026-12-25 |  |
-| [juliac --trim: Laplace transform execution fails on missing runtime dispatches (has_symwrapper, Base.isequal,…](https://github.com/JuliaSymbolics/Symbolics.jl/issues/2223) 💬 3 | [JuliaSymbolics/Symbolics.jl](https://github.com/JuliaSymbolics/Symbolics.jl) | 1.6k | 🟡 help wanted | 2026-12-23 |  |
+| [juliac --trim: Laplace transform execution fails on missing runtime dispatches (has_symwrapper, Base.isequal,…](https://github.com/JuliaSymbolics/Symbolics.jl/issues/2223) 💬 3 | [JuliaSymbolics/Symbolics.jl](https://github.com/JuliaSymbolics/Symbolics.jl) | 1.5k | 🟡 help wanted | 2026-12-23 |  |
 | [Add a 'BVHTree' field to 'GeoTable'](https://github.com/JuliaEarth/GeoStats.jl/issues/606) 💬 2 | [JuliaEarth/GeoStats.jl](https://github.com/JuliaEarth/GeoStats.jl) | 598 | 🟡 help wanted | 2026-12-15 | [📘 guide](https://github.com/JuliaEarth/GeoStats.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Implement '@formula' support in 'Kriging' model](https://github.com/JuliaEarth/GeoStats.jl/issues/573) 💬 2 | [JuliaEarth/GeoStats.jl](https://github.com/JuliaEarth/GeoStats.jl) | 598 | 🟡 help wanted | 2026-12-01 | [📘 guide](https://github.com/JuliaEarth/GeoStats.jl/blob/HEAD/CONTRIBUTING.md) |
 | [FR: Random sampler for 'Iterators.ProductIterator'](https://github.com/JuliaLang/julia/issues/43266) 💬 5 | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49.4k | 🟢 beginner | 2026-11-13 | 🤖 disclose AI use · [📘 guide](https://github.com/JuliaLang/julia/blob/HEAD/CONTRIBUTING.md) |

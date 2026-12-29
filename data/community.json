@@ -907,6 +907,11 @@
    "avatar": "https://avatars.githubusercontent.com/u/228244963?v=4"
   },
   {
+   "login": "sharp235",
+   "contributions": 1,
+   "avatar": "https://avatars.githubusercontent.com/u/374920386?v=4"
+  },
+  {
    "login": "ShashwatSingh321",
    "contributions": 1,
    "avatar": "https://avatars.githubusercontent.com/u/174745219?v=4"
@@ -1037,6 +1042,11 @@
    "avatar": "https://avatars.githubusercontent.com/u/285989067?v=4"
   },
   {
+   "login": "webdevsamran",
+   "contributions": 1,
+   "avatar": "https://avatars.githubusercontent.com/u/121370806?v=4"
+  },
+  {
    "login": "yash-sharmaji",
    "contributions": 1,
    "avatar": "https://avatars.githubusercontent.com/u/231248727?v=4"
@@ -1050,28 +1060,40 @@
  "stats": {
   "source": "GitHub API, merged pull requests on TanbirRamim/open-source-radar; outside = author is not the owner or a bot",
   "as_of": "2026-12-29",
-  "outside_contributors": 195,
-  "outside_merged_prs": 359,
+  "outside_contributors": 197,
+  "outside_merged_prs": 361,
   "median_merge_minutes": 56,
   "p75_merge_hours": 3.9,
-  "p90_merge_hours": 16.4,
+  "p90_merge_hours": 16.1,
   "share_merged_within_24h": 0.939,
   "first_merge": "2026-09-15",
-  "last_merge": "2026-12-28",
+  "last_merge": "2026-12-29",
   "outside_merged_prs_per_month": {
    "2026-09": 6,
    "2026-10": 106,
    "2026-11": 57,
-   "2026-12": 190
+   "2026-12": 192
   },
   "new_outside_contributors_per_month": {
    "2026-09": 6,
    "2026-10": 76,
    "2026-11": 32,
-   "2026-12": 81
+   "2026-12": 83
   }
  },
  "recent_merged": [
+  {
+   "number": 1093,
+   "title": "PHP quickstart: add commands for running some of the tests",
+   "login": "sharp235",
+   "merged_at": "2026-12-29T12:27:55Z"
+  },
+  {
+   "number": 1092,
+   "title": "feat(site): add Kind of work filter",
+   "login": "webdevsamran",
+   "merged_at": "2026-12-29T03:56:51Z"
+  },
   {
    "number": 1083,
    "title": "Contributor page: On Radar chips, sitemap, llms.txt and translations",
@@ -1299,18 +1321,6 @@
    "title": "Translate chapter 5 to Hebrew",
    "login": "rajshekharbind",
    "merged_at": "2026-12-20T21:50:39Z"
-  },
-  {
-   "number": 979,
-   "title": "Translate chapter 6 to Serbian",
-   "login": "rajshekharbind",
-   "merged_at": "2026-12-20T21:49:12Z"
-  },
-  {
-   "number": 978,
-   "title": "Version asset links in the scheduled refresh deploy",
-   "login": "ShashwatSingh321",
-   "merged_at": "2026-12-20T17:09:04Z"
   }
  ],
  "good_first_issues": [
