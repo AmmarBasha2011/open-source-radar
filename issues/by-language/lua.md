@@ -1,10 +1,10 @@
 # Lua issues
 
-**29** open issues (18 labeled for beginners) across **9** active Lua projects.
+**28** open issues (18 labeled for beginners) across **8** active Lua projects.
 
 [Lua quickstart](../../languages/lua.md) · [RSS feed](https://radar.tanbirramim.com/feeds/lua.xml)
 
-> Updated automatically on **2026-12-29 00:57 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-29 02:04 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -39,5 +39,4 @@
 | [Locations with known existing but non-public feeds](https://github.com/public-transport/transitous/issues/585) 💬 10 | [public-transport/transitous](https://github.com/public-transport/transitous) | 794 | 🟢 beginner | 2026-09-11 | 📄 AI policy |
 | [Query files (and other Lisp dialects) are missing indentation support](https://github.com/nvim-treesitter/nvim-treesitter/issues/2397) 💬 7 | [nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) | 14.7k | 🟢 beginner | 2026-08-10 | [📘 guide](https://github.com/nvim-treesitter/nvim-treesitter/blob/HEAD/CONTRIBUTING.md) |
 | [Integrate Swedish realtime feeds](https://github.com/public-transport/transitous/issues/125) 💬 7 | [public-transport/transitous](https://github.com/public-transport/transitous) | 794 | 🟢 beginner | 2026-08-06 | 📄 AI policy |
-| [Home Manager (nix) config is not supported with the lua version](https://github.com/zjeffer/split-monitor-workspaces/issues/293) 💬 6 | [zjeffer/split-monitor-workspaces](https://github.com/zjeffer/split-monitor-workspaces) | 818 | 🟡 help wanted | 2026-07-06 | 📄 AI policy · [📘 guide](https://github.com/zjeffer/split-monitor-workspaces/blob/HEAD/CONTRIBUTING.md) |
 | [Add feeds from TUMI Datahub](https://github.com/public-transport/transitous/issues/584) 💬 2 | [public-transport/transitous](https://github.com/public-transport/transitous) | 794 | 🟢 beginner | 2026-07-02 | 📄 AI policy |

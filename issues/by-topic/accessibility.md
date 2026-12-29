@@ -1,8 +1,8 @@
 # Accessibility issues
 
-**25** open issues (9 labeled for beginners) across **12** projects tagged with topics like `accessibility`, `a11y`, `wcag`, `aria`, `screen-reader`, `screenreader`.
+**22** open issues (7 labeled for beginners) across **9** projects tagged with topics like `accessibility`, `a11y`, `wcag`, `aria`, `screen-reader`, `screenreader`.
 
-> Updated automatically on **2026-12-29 00:57 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-29 02:04 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -10,17 +10,14 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [Speech: an offline Mandarin voice, so spoken guidance needs neither the network nor espeak](https://github.com/DresdenGman/QuietFrame/issues/89) | [DresdenGman/QuietFrame](https://github.com/DresdenGman/QuietFrame) | 774 | 🟡 help wanted | 2026-12-25 | [📘 guide](https://github.com/DresdenGman/QuietFrame/blob/HEAD/CONTRIBUTING.md) |
-| [examples.js: When formatting HTML source, the script truncates javascript in script tag](https://github.com/w3c/aria-practices/issues/1203) 💬 8 | [w3c/aria-practices](https://github.com/w3c/aria-practices) | 1.4k | 🟢 beginner | 2026-12-24 | [📘 guide](https://github.com/w3c/aria-practices/blob/HEAD/CONTRIBUTING.md) |
 | [Use 'null' instead of 'Number.NaN' in NumberField component](https://github.com/adobe/react-spectrum/issues/6971) 💬 7 | [adobe/react-spectrum](https://github.com/adobe/react-spectrum) | 16.2k | 🟡 help wanted | 2026-12-22 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/adobe/react-spectrum/blob/HEAD/CONTRIBUTING.md) |
 | [NumberField opens numeric keyboard with , instead of . on some iPhone regions](https://github.com/adobe/react-spectrum/issues/5731) 💬 7 | [adobe/react-spectrum](https://github.com/adobe/react-spectrum) | 16.2k | 🟡 help wanted | 2026-12-20 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/adobe/react-spectrum/blob/HEAD/CONTRIBUTING.md) |
-| [Add filtering to the board lists on the communicator builder](https://github.com/cboard-org/cboard/issues/628) 💬 3 | [cboard-org/cboard](https://github.com/cboard-org/cboard) | 776 | 🟡 help wanted | 2026-12-17 | [📘 guide](https://github.com/cboard-org/cboard/blob/HEAD/CONTRIBUTING.md) |
 | [read: expose loaded-history boundary and support bounded historical loading](https://github.com/channprj/kmsg/issues/23) | [channprj/kmsg](https://github.com/channprj/kmsg) | 301 | 🟡 help wanted | 2026-11-27 |  |
 | [read: collapsed long-message previews have no truncation/completeness signal](https://github.com/channprj/kmsg/issues/22) | [channprj/kmsg](https://github.com/channprj/kmsg) | 301 | 🟡 help wanted | 2026-11-27 |  |
-| [📰 Help Wanted: Create Wikipedia Page for Vocalinux](https://github.com/VocaHQ/vocalinux/issues/233) 💬 32 | [VocaHQ/vocalinux](https://github.com/VocaHQ/vocalinux) | 1.1k | 🟢 beginner | 2026-11-21 | [📘 guide](https://github.com/VocaHQ/vocalinux/blob/HEAD/CONTRIBUTING.md) |
 | [Deprecate & delete lou_hyphenate](https://github.com/liblouis/liblouis/issues/1396) 💬 1 | [liblouis/liblouis](https://github.com/liblouis/liblouis) | 365 | 🟡 help wanted | 2026-11-19 | 🤖 disclose AI use · [📘 guide](https://github.com/liblouis/liblouis/blob/HEAD/CONTRIBUTING.md) |
 | [\[Broken Website\] \[Google Workspace enterprise\] Google Meet chat breaks and has missing buttons](https://github.com/darkreader/darkreader/issues/15953) 💬 11 | [darkreader/darkreader](https://github.com/darkreader/darkreader) | 22.7k | 🟡 help wanted | 2026-11-02 | [📘 guide](https://github.com/darkreader/darkreader/blob/HEAD/CONTRIBUTING.md) |
 | [Selectable Collection keyboardDelegates](https://github.com/adobe/react-spectrum/issues/6839) 💬 1 | [adobe/react-spectrum](https://github.com/adobe/react-spectrum) | 16.2k | 🟡 help wanted | 2026-10-03 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/adobe/react-spectrum/blob/HEAD/CONTRIBUTING.md) |
+| [Add contextual notes to components, elements, and CSS properties](https://github.com/webstudio-is/webstudio/issues/1714) 💬 2 | [webstudio-is/webstudio](https://github.com/webstudio-is/webstudio) | 9.3k | 🟡 help wanted | 2026-10-02 |  |
 | [Preference-test generated themes to validate the lever matrix](https://github.com/ckryptickunal/OpenDesigner/issues/17) | [ckryptickunal/OpenDesigner](https://github.com/ckryptickunal/OpenDesigner) | 257 | 🟡 help wanted | 2026-09-23 | [📘 guide](https://github.com/ckryptickunal/OpenDesigner/blob/HEAD/CONTRIBUTING.md) |
 | [Add European and Japanese driving HMI rules to the car device class](https://github.com/ckryptickunal/OpenDesigner/issues/12) | [ckryptickunal/OpenDesigner](https://github.com/ckryptickunal/OpenDesigner) | 257 | 🟢 beginner | 2026-09-23 | [📘 guide](https://github.com/ckryptickunal/OpenDesigner/blob/HEAD/CONTRIBUTING.md) |
 | [Hands-on test: what does Figma's native DTCG export write?](https://github.com/ckryptickunal/OpenDesigner/issues/9) | [ckryptickunal/OpenDesigner](https://github.com/ckryptickunal/OpenDesigner) | 257 | 🟡 help wanted | 2026-09-23 | [📘 guide](https://github.com/ckryptickunal/OpenDesigner/blob/HEAD/CONTRIBUTING.md) |

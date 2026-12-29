@@ -1,10 +1,10 @@
 # HTML issues
 
-**65** open issues (24 labeled for beginners) across **25** active HTML projects.
+**62** open issues (22 labeled for beginners) across **22** active HTML projects.
 
 [HTML quickstart](../../languages/html-css.md) · [RSS feed](https://radar.tanbirramim.com/feeds/html.xml)
 
-> Updated automatically on **2026-12-29 00:57 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-29 02:04 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -14,7 +14,6 @@
 | --- | --- | ---: | --- | --- | --- |
 | [Test readyState in synthetic documents.](https://github.com/web-platform-tests/wpt/issues/1510) 💬 4 | [web-platform-tests/wpt](https://github.com/web-platform-tests/wpt) | 6.4k | 🟢 beginner | 2026-12-27 | [📘 guide](https://github.com/web-platform-tests/wpt/blob/HEAD/CONTRIBUTING.md) |
 | [\[Initiative\]: Scale and performance testing guidance](https://github.com/cncf/toc/issues/2233) 💬 18 | [cncf/toc](https://github.com/cncf/toc) | 1.9k | 🟡 help wanted | 2026-12-25 | [📘 guide](https://github.com/cncf/toc/blob/HEAD/CONTRIBUTING.md) |
-| [examples.js: When formatting HTML source, the script truncates javascript in script tag](https://github.com/w3c/aria-practices/issues/1203) 💬 8 | [w3c/aria-practices](https://github.com/w3c/aria-practices) | 1.4k | 🟢 beginner | 2026-12-24 | [📘 guide](https://github.com/w3c/aria-practices/blob/HEAD/CONTRIBUTING.md) |
 | [NuGet plugin credential providers window is still visible](https://github.com/NuGet/Home/issues/8730) 💬 9 | [NuGet/Home](https://github.com/NuGet/Home) | 1.6k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/NuGet/Home/blob/HEAD/CONTRIBUTING.md) |
 | [\[Initiative\]: Cloud Native Business Continuity: whitepaper and best practices](https://github.com/cncf/toc/issues/1779) 💬 28 | [cncf/toc](https://github.com/cncf/toc) | 1.9k | 🟡 help wanted | 2026-12-21 | [📘 guide](https://github.com/cncf/toc/blob/HEAD/CONTRIBUTING.md) |
 | [Add a test for the reason in the websocket close handshake](https://github.com/web-platform-tests/wpt/issues/2253) 💬 1 | [web-platform-tests/wpt](https://github.com/web-platform-tests/wpt) | 6.4k | 🟢 beginner | 2026-12-19 | [📘 guide](https://github.com/web-platform-tests/wpt/blob/HEAD/CONTRIBUTING.md) |
@@ -35,7 +34,6 @@
 | [Native speaker review wanted: Simplified Chinese translations](https://github.com/mohitagw15856/pm-claude-skills/issues/533) | [mohitagw15856/pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) | 1.7k | 🟡 help wanted | 2026-11-26 | [📘 guide](https://github.com/mohitagw15856/pm-claude-skills/blob/HEAD/CONTRIBUTING.md) |
 | [Remove/replace state key example with a real event](https://github.com/matrix-org/matrix-spec/issues/632) 💬 2 | [matrix-org/matrix-spec](https://github.com/matrix-org/matrix-spec) | 347 | 🟢 beginner | 2026-11-26 | 🔏 DCO · [📘 guide](https://github.com/matrix-org/matrix-spec/blob/HEAD/CONTRIBUTING.rst) |
 | [Add the search term in the result page](https://github.com/openfoodfacts/openfoodfacts-server/issues/5172) 💬 9 | [openfoodfacts/openfoodfacts-server](https://github.com/openfoodfacts/openfoodfacts-server) | 1.2k | 🟢 beginner | 2026-11-25 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/openfoodfacts/openfoodfacts-server/blob/HEAD/CONTRIBUTING.md) |
-| [Confirm new ubuntu-latest GH runner image is fine](https://github.com/mozilla/bedrock/issues/17386) 💬 2 | [mozilla/bedrock](https://github.com/mozilla/bedrock) | 1.3k | 🟡 help wanted | 2026-11-20 | [📘 guide](https://github.com/mozilla/bedrock/blob/HEAD/.github/CONTRIBUTING.md) |
 | [document using Contour with an ALB](https://github.com/projectcontour/contour/issues/5939) 💬 2 | [projectcontour/contour](https://github.com/projectcontour/contour) | 4k | 🟡 help wanted | 2026-11-17 | 🔏 DCO · [📘 guide](https://github.com/projectcontour/contour/blob/HEAD/CONTRIBUTING.md) |
 | [Map Industry Attributes to Processes](https://github.com/ontologyportal/sumo/issues/773) | [ontologyportal/sumo](https://github.com/ontologyportal/sumo) | 299 | 🟡 help wanted | 2026-11-16 | [📘 guide](https://github.com/ontologyportal/sumo/blob/HEAD/CONTRIBUTING.md) |
 | [emoji request: vegan symbol (Ⓥ) and vegetarian indicator](https://github.com/hfg-gmuend/openmoji/issues/620) 💬 5 | [hfg-gmuend/openmoji](https://github.com/hfg-gmuend/openmoji) | 4.6k | 🟡 help wanted | 2026-11-05 | [📘 guide](https://github.com/hfg-gmuend/openmoji/blob/HEAD/CONTRIBUTING.md) |
@@ -60,7 +58,6 @@
 | [配音视频内容卡点不准](https://github.com/nexu-io/html-video/issues/36) 💬 10 | [nexu-io/html-video](https://github.com/nexu-io/html-video) | 5.1k | 🟡 help wanted | 2026-09-22 | ✍️ CLA · [📘 guide](https://github.com/nexu-io/html-video/blob/HEAD/CONTRIBUTING.md) |
 | [Background music preview player shows incorrect progress on Windows](https://github.com/nexu-io/html-video/issues/68) 💬 27 | [nexu-io/html-video](https://github.com/nexu-io/html-video) | 5.1k | 🟡 help wanted | 2026-09-21 | ✍️ CLA · [📘 guide](https://github.com/nexu-io/html-video/blob/HEAD/CONTRIBUTING.md) |
 | [Headscale with reverse proxy Zoraxy not working because allegedly WebSockets are not passing through](https://github.com/tobychui/zoraxy/issues/1012) 💬 9 | [tobychui/zoraxy](https://github.com/tobychui/zoraxy) | 5.6k | 🟡 help wanted | 2026-09-09 | [📘 guide](https://github.com/tobychui/zoraxy/blob/HEAD/CONTRIBUTING.md) |
-| [Check for obsoletes](https://github.com/mgaudet/CompilerJobs/issues/83) 💬 5 | [mgaudet/CompilerJobs](https://github.com/mgaudet/CompilerJobs) | 784 | 🟢 beginner | 2026-09-08 |  |
 | ['matrix' isn't an allowed scheme in message html](https://github.com/matrix-org/matrix-spec/issues/1640) 💬 4 | [matrix-org/matrix-spec](https://github.com/matrix-org/matrix-spec) | 347 | 🟢 beginner | 2026-09-08 | 🔏 DCO · [📘 guide](https://github.com/matrix-org/matrix-spec/blob/HEAD/CONTRIBUTING.rst) |
 | [Reword late payment warning on Outreachy intern dashboard](https://github.com/outreachy/website/issues/536) 💬 6 | [outreachy/website](https://github.com/outreachy/website) | 317 | 🟡 help wanted | 2026-09-01 |  |
 | [update HTTPProxy status reporting documentation](https://github.com/projectcontour/contour/issues/3144) 💬 2 | [projectcontour/contour](https://github.com/projectcontour/contour) | 4k | 🟢 beginner | 2026-08-30 | 🔏 DCO · [📘 guide](https://github.com/projectcontour/contour/blob/HEAD/CONTRIBUTING.md) |
