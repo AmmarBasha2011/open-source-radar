@@ -1,7 +1,7 @@
 {
  "about": "People with commits on Radar's default branch, from the GitHub API. 'photo' lists accounts whose avatar is a photo of a person (checked by eye), so the home page crowd shows real faces; everyone appears in the full wall.",
  "source": "https://api.github.com/repos/TanbirRamim/open-source-radar/contributors",
- "checked": "2026-12-27",
+ "checked": "2026-12-29",
  "owner": "TanbirRamim",
  "repo": "https://github.com/TanbirRamim/open-source-radar",
  "photo": [
@@ -122,14 +122,19 @@
    "avatar": "https://avatars.githubusercontent.com/u/328813904?v=4"
   },
   {
+   "login": "badrisatyam1-ctrl",
+   "contributions": 5,
+   "avatar": "https://avatars.githubusercontent.com/u/240858953?v=4"
+  },
+  {
+   "login": "xingyueweiwei",
+   "contributions": 5,
+   "avatar": "https://avatars.githubusercontent.com/u/329614481?v=4"
+  },
+  {
    "login": "AkashGowdaNC",
    "contributions": 4,
    "avatar": "https://avatars.githubusercontent.com/u/181442928?v=4"
-  },
-  {
-   "login": "badrisatyam1-ctrl",
-   "contributions": 4,
-   "avatar": "https://avatars.githubusercontent.com/u/240858953?v=4"
   },
   {
    "login": "dbdefault",
@@ -145,6 +150,11 @@
    "login": "Matuto-7",
    "contributions": 4,
    "avatar": "https://avatars.githubusercontent.com/u/220632524?v=4"
+  },
+  {
+   "login": "rrtka",
+   "contributions": 4,
+   "avatar": "https://avatars.githubusercontent.com/u/217019287?v=4"
   },
   {
    "login": "TanmayGaidhani",
@@ -315,6 +325,11 @@
    "login": "mohaaraa099",
    "contributions": 2,
    "avatar": "https://avatars.githubusercontent.com/u/201125494?v=4"
+  },
+  {
+   "login": "Murtuza-Chawala",
+   "contributions": 2,
+   "avatar": "https://avatars.githubusercontent.com/u/53729366?v=4"
   },
   {
    "login": "OKAN-SOFTWARE",
@@ -505,6 +520,11 @@
    "login": "ChandreshwarNathTripathi",
    "contributions": 1,
    "avatar": "https://avatars.githubusercontent.com/u/255928599?v=4"
+  },
+  {
+   "login": "CoBrIX44",
+   "contributions": 1,
+   "avatar": "https://avatars.githubusercontent.com/u/247298049?v=4"
   },
   {
    "login": "ConsistDust3838",
@@ -897,6 +917,11 @@
    "avatar": "https://avatars.githubusercontent.com/u/209868050?v=4"
   },
   {
+   "login": "shivam6392",
+   "contributions": 1,
+   "avatar": "https://avatars.githubusercontent.com/u/119709569?v=4"
+  },
+  {
    "login": "shivangmathur2008-stack",
    "contributions": 1,
    "avatar": "https://avatars.githubusercontent.com/u/314700633?v=4"
@@ -1012,11 +1037,6 @@
    "avatar": "https://avatars.githubusercontent.com/u/285989067?v=4"
   },
   {
-   "login": "xingyueweiwei",
-   "contributions": 1,
-   "avatar": "https://avatars.githubusercontent.com/u/329614481?v=4"
-  },
-  {
    "login": "yash-sharmaji",
    "contributions": 1,
    "avatar": "https://avatars.githubusercontent.com/u/231248727?v=4"
@@ -1029,29 +1049,107 @@
  ],
  "stats": {
   "source": "GitHub API, merged pull requests on TanbirRamim/open-source-radar; outside = author is not the owner or a bot",
-  "as_of": "2026-12-27",
-  "outside_contributors": 191,
-  "outside_merged_prs": 346,
-  "median_merge_minutes": 59,
-  "p75_merge_hours": 4.0,
-  "p90_merge_hours": 17.6,
-  "share_merged_within_24h": 0.936,
+  "as_of": "2026-12-29",
+  "outside_contributors": 195,
+  "outside_merged_prs": 359,
+  "median_merge_minutes": 56,
+  "p75_merge_hours": 3.9,
+  "p90_merge_hours": 16.4,
+  "share_merged_within_24h": 0.939,
   "first_merge": "2026-09-15",
-  "last_merge": "2026-12-27",
+  "last_merge": "2026-12-28",
   "outside_merged_prs_per_month": {
    "2026-09": 6,
    "2026-10": 106,
    "2026-11": 57,
-   "2026-12": 177
+   "2026-12": 190
   },
   "new_outside_contributors_per_month": {
    "2026-09": 6,
    "2026-10": 76,
    "2026-11": 32,
-   "2026-12": 77
+   "2026-12": 81
   }
  },
  "recent_merged": [
+  {
+   "number": 1083,
+   "title": "Contributor page: On Radar chips, sitemap, llms.txt and translations",
+   "login": "xingyueweiwei",
+   "merged_at": "2026-12-28T23:12:06Z"
+  },
+  {
+   "number": 1079,
+   "title": "Translate guide chapter 2 (setup) to Simplified Chinese",
+   "login": "xingyueweiwei",
+   "merged_at": "2026-12-28T23:06:44Z"
+  },
+  {
+   "number": 1077,
+   "title": "Contributor page: group merged PRs by project and render the list",
+   "login": "xingyueweiwei",
+   "merged_at": "2026-12-28T17:19:44Z"
+  },
+  {
+   "number": 1078,
+   "title": "Pipeline: give each issue a kind",
+   "login": "CoBrIX44",
+   "merged_at": "2026-12-28T17:18:34Z"
+  },
+  {
+   "number": 1076,
+   "title": "docs: translate chapter 6 to Hebrew (#1002)",
+   "login": "rrtka",
+   "merged_at": "2026-12-28T13:33:58Z"
+  },
+  {
+   "number": 1075,
+   "title": "Pipeline: count outside contributors who come back to a project",
+   "login": "xingyueweiwei",
+   "merged_at": "2026-12-28T13:32:04Z"
+  },
+  {
+   "number": 1074,
+   "title": "Make start picks safer and owner-diverse",
+   "login": "Murtuza-Chawala",
+   "merged_at": "2026-12-28T12:33:57Z"
+  },
+  {
+   "number": 1073,
+   "title": "Translate chapter 7 (communication) to Serbian",
+   "login": "rrtka",
+   "merged_at": "2026-12-28T12:32:26Z"
+  },
+  {
+   "number": 1072,
+   "title": "Translate guide chapter 9 to Polish",
+   "login": "rrtka",
+   "merged_at": "2026-12-28T10:37:05Z"
+  },
+  {
+   "number": 1071,
+   "title": "Test issue-discovered repository eligibility and batch recovery",
+   "login": "Murtuza-Chawala",
+   "merged_at": "2026-12-28T10:35:52Z"
+  },
+  {
+   "number": 1070,
+   "title": "Test translated FAQs against English (#939)",
+   "login": "rrtka",
+   "merged_at": "2026-12-28T09:36:44Z"
+  },
+  {
+   "number": 1069,
+   "title": "fix: prevent iOS zoom on mobile form fields",
+   "login": "badrisatyam1-ctrl",
+   "merged_at": "2026-12-28T07:31:59Z"
+  },
+  {
+   "number": 1068,
+   "title": "Exclude the visible sort from the folded-filter count",
+   "login": "shivam6392",
+   "merged_at": "2026-12-28T00:05:56Z"
+  },
   {
    "number": 1060,
    "title": "Give documentation issues a recommendation boost Feature/ai issue recommendations",
@@ -1213,122 +1311,35 @@
    "title": "Version asset links in the scheduled refresh deploy",
    "login": "ShashwatSingh321",
    "merged_at": "2026-12-20T17:09:04Z"
-  },
-  {
-   "number": 976,
-   "title": "Translate \"guide/\" to Indonesian",
-   "login": "oasisbim",
-   "merged_at": "2026-12-20T07:07:34Z"
-  },
-  {
-   "number": 971,
-   "title": "Add the issue tracker storage module (#960)",
-   "login": "ConsistDust3838",
-   "merged_at": "2026-12-18T18:20:58Z"
-  },
-  {
-   "number": 970,
-   "title": "test: cover radar star count edge cases",
-   "login": "shankarpranith",
-   "merged_at": "2026-12-18T14:48:50Z"
-  },
-  {
-   "number": 955,
-   "title": "Translate chapter 4 (find an issue) to Ukrainian (Issue #943)",
-   "login": "RaunakTiwari798",
-   "merged_at": "2026-12-18T11:35:01Z"
-  },
-  {
-   "number": 952,
-   "title": "Translate chapter 5 to Ukrainian",
-   "login": "irwanmaulana1607-crypto",
-   "merged_at": "2026-12-18T11:33:11Z"
-  },
-  {
-   "number": 954,
-   "title": "Show a small project chip on issue cards",
-   "login": "72umesh",
-   "merged_at": "2026-12-18T11:29:56Z"
-  },
-  {
-   "number": 953,
-   "title": "feat: add title attribute with opened date to beginner page time elements (#936)",
-   "login": "2389400626lh-ops",
-   "merged_at": "2026-12-18T11:29:25Z"
-  },
-  {
-   "number": 951,
-   "title": "Check translated chapter links throughout the guide",
-   "login": "mahdi-taghi",
-   "merged_at": "2026-12-18T11:28:28Z"
-  },
-  {
-   "number": 950,
-   "title": "Add fork-sync and squash answers to Spanish FAQ (Issue #940)",
-   "login": "RaunakTiwari798",
-   "merged_at": "2026-12-17T19:58:25Z"
-  },
-  {
-   "number": 949,
-   "title": "docs(pt-BR): add fork sync and squash answers to FAQ",
-   "login": "atom2558",
-   "merged_at": "2026-12-17T15:32:11Z"
-  },
-  {
-   "number": 946,
-   "title": "test: check that #anchor links in guide markdown match headings",
-   "login": "Phantom6Paradise7",
-   "merged_at": "2026-12-17T11:31:47Z"
-  },
-  {
-   "number": 945,
-   "title": "docs(he): translate chapter 4 find an issue guide",
-   "login": "kumarayush08740-rgb",
-   "merged_at": "2026-12-17T10:31:26Z"
-  },
-  {
-   "number": 935,
-   "title": "docs: translate first pull request guide to Serbian",
-   "login": "laozhej",
-   "merged_at": "2026-12-17T09:02:05Z"
   }
  ],
  "good_first_issues": [
   {
-   "number": 1008,
-   "title": "Translate chapter 9 (keep going) to Polish",
+   "number": 1082,
+   "title": "Translate chapter 8 (reviews) to Serbian",
    "labels": [
     "translation"
    ],
    "claimed": false,
-   "created_at": "2026-12-22T23:18:57Z"
+   "created_at": "2026-12-28T17:30:27Z"
   },
   {
-   "number": 1007,
-   "title": "Translate chapter 2 (setup) to Simplified Chinese",
+   "number": 1081,
+   "title": "Translate chapter 10 (reading a codebase) to Polish",
    "labels": [
     "translation"
    ],
    "claimed": false,
-   "created_at": "2026-12-22T23:18:55Z"
+   "created_at": "2026-12-28T17:30:27Z"
   },
   {
-   "number": 1002,
-   "title": "Translate chapter 6 (rules before you start) to Hebrew",
+   "number": 1080,
+   "title": "Translate chapter 7 (communication) to Hebrew",
    "labels": [
     "translation"
    ],
    "claimed": false,
-   "created_at": "2026-12-22T00:14:48Z"
-  },
-  {
-   "number": 1001,
-   "title": "Translate chapter 7 (communication) to Serbian",
-   "labels": [
-    "translation"
-   ],
-   "claimed": false,
-   "created_at": "2026-12-22T00:14:47Z"
+   "created_at": "2026-12-28T17:30:26Z"
   },
   {
    "number": 975,
@@ -1347,13 +1358,6 @@
    ],
    "claimed": false,
    "created_at": "2026-12-19T12:57:22Z"
-  },
-  {
-   "number": 939,
-   "title": "Test that translated FAQs don't fall behind the English one",
-   "labels": [],
-   "claimed": false,
-   "created_at": "2026-12-17T09:04:39Z"
   },
   {
    "number": 1016,

@@ -1,10 +1,10 @@
 # OCaml issues
 
-**28** open issues (23 labeled for beginners) across **9** active OCaml projects.
+**27** open issues (23 labeled for beginners) across **8** active OCaml projects.
 
 [OCaml quickstart](../../languages/ocaml.md) · [RSS feed](https://radar.tanbirramim.com/feeds/ocaml.xml)
 
-> Updated automatically on **2026-12-27 22:29 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-29 00:57 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -23,7 +23,6 @@
 | [More precise float domain for 'float' and 'double'](https://github.com/goblint/analyzer/issues/919) | [goblint/analyzer](https://github.com/goblint/analyzer) | 261 | 🟢 beginner | 2026-11-11 |  |
 | [Determine list of thread wrappers & Create autotuner for it](https://github.com/goblint/analyzer/issues/1066) | [goblint/analyzer](https://github.com/goblint/analyzer) | 261 | 🟢 beginner | 2026-11-11 |  |
 | [CoqIDE input mode broken sometimes?](https://github.com/rocq-prover/rocq/issues/14501) 💬 49 | [rocq-prover/rocq](https://github.com/rocq-prover/rocq) | 5.7k | 🟡 help wanted | 2026-11-02 | 📄 AI policy · [📘 guide](https://github.com/rocq-prover/rocq/blob/HEAD/CONTRIBUTING.md) |
-| [WASM support](https://github.com/tjammer/raylib-ocaml/issues/36) 💬 7 | [tjammer/raylib-ocaml](https://github.com/tjammer/raylib-ocaml) | 272 | 🟡 help wanted | 2026-10-29 |  |
 | [Named targets](https://github.com/ocaml/dune/issues/3309) 💬 6 | [ocaml/dune](https://github.com/ocaml/dune) | 2k | 🟢 beginner | 2026-10-02 | 🔏 DCO · [📘 guide](https://github.com/ocaml/dune/blob/HEAD/CONTRIBUTING.md) |
 | [dune fmt should be able to format single files](https://github.com/ocaml/dune/issues/7287) 💬 8 | [ocaml/dune](https://github.com/ocaml/dune) | 2k | 🟢 beginner | 2026-10-02 | 🔏 DCO · [📘 guide](https://github.com/ocaml/dune/blob/HEAD/CONTRIBUTING.md) |
 | [\[FEATURE REQUEST\] Allow to pass flags to Binaryen](https://github.com/ocsigen/js_of_ocaml/issues/1956) 💬 1 | [ocsigen/js_of_ocaml](https://github.com/ocsigen/js_of_ocaml) | 1.2k | 🟢 beginner | 2026-10-02 | [📘 guide](https://github.com/ocsigen/js_of_ocaml/blob/HEAD/CONTRIBUTING.md) |

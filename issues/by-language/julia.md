@@ -1,10 +1,10 @@
 # Julia issues
 
-**45** open issues (26 labeled for beginners) across **18** active Julia projects.
+**48** open issues (29 labeled for beginners) across **17** active Julia projects.
 
 [Julia quickstart](../../languages/julia.md) · [RSS feed](https://radar.tanbirramim.com/feeds/julia.xml)
 
-> Updated automatically on **2026-12-27 22:29 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-29 00:57 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,11 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Vector valued DataInterpolations.jl interpolation causes indexing failure in MTK equation](https://github.com/SciML/ModelingToolkit.jl/issues/3341) 💬 3 | [SciML/ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl) | 1.7k | 🟡 help wanted | 2026-12-28 | [📘 guide](https://github.com/SciML/ModelingToolkit.jl/blob/HEAD/CONTRIBUTING.md) |
+| ['@mtkmodel' macro requires imports from MTK](https://github.com/SciML/ModelingToolkit.jl/issues/3640) 💬 2 | [SciML/ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl) | 1.7k | 🟢 beginner | 2026-12-28 | [📘 guide](https://github.com/SciML/ModelingToolkit.jl/blob/HEAD/CONTRIBUTING.md) |
+| [Preserve BigFloat precision through second-order cispi expansion](https://github.com/JuliaSymbolics/Symbolics.jl/issues/2287) | [JuliaSymbolics/Symbolics.jl](https://github.com/JuliaSymbolics/Symbolics.jl) | 1.6k | 🟢 beginner | 2026-12-28 |  |
+| [Preserve concrete symbolic phase result types in derivative rules](https://github.com/JuliaSymbolics/Symbolics.jl/issues/2288) | [JuliaSymbolics/Symbolics.jl](https://github.com/JuliaSymbolics/Symbolics.jl) | 1.6k | 🟢 beginner | 2026-12-28 |  |
+| [Bad data in 'sol\[:var\]' after 'PresetTimeCallback'](https://github.com/SciML/ModelingToolkit.jl/issues/4073) 💬 4 | [SciML/ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl) | 1.7k | 🟡 help wanted | 2026-12-27 | [📘 guide](https://github.com/SciML/ModelingToolkit.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Interface tests fail on 'JLArrays.JLArray' in 'test/helpers/device_generic.jl'](https://github.com/SciML/NeuralPDE.jl/issues/1317) 💬 1 | [SciML/NeuralPDE.jl](https://github.com/SciML/NeuralPDE.jl) | 1.2k | 🟡 help wanted | 2026-12-26 |  |
 | [Documentation build fails in 'docs/src/tutorials/pdesystem.md:174-194'](https://github.com/SciML/NeuralPDE.jl/issues/1318) 💬 1 | [SciML/NeuralPDE.jl](https://github.com/SciML/NeuralPDE.jl) | 1.2k | 🟢 beginner | 2026-12-26 |  |
 | [Check the rounded time before inserting a stop into a Float32 CVODE queue](https://github.com/SciML/Sundials.jl/issues/611) 💬 1 | [SciML/Sundials.jl](https://github.com/SciML/Sundials.jl) | 217 | 🟢 beginner | 2026-12-26 |  |
@@ -19,13 +24,10 @@
 | [MTK is not able to simplify this simple DAE of a pH neutralization reactor](https://github.com/SciML/ModelingToolkit.jl/issues/5398) 💬 7 | [SciML/ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl) | 1.7k | 🟡 help wanted | 2026-12-25 | [📘 guide](https://github.com/SciML/ModelingToolkit.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Strip zygote frames from mutation error stack trace](https://github.com/FluxML/Zygote.jl/issues/1501) 💬 2 | [FluxML/Zygote.jl](https://github.com/FluxML/Zygote.jl) | 1.6k | 🟡 help wanted | 2026-12-25 |  |
 | [Add devdocs for important internal functions](https://github.com/FluxML/Zygote.jl/issues/1274) 💬 3 | [FluxML/Zygote.jl](https://github.com/FluxML/Zygote.jl) | 1.6k | 🟢 beginner | 2026-12-25 |  |
-| [Benchmark CI: action-v1 tag lacks the handle_caches.jl the AirspeedVelocity 0.6 CLI loads, so every PR's benc…](https://github.com/SciML/LinearSolve.jl/issues/1557) 💬 3 | [SciML/LinearSolve.jl](https://github.com/SciML/LinearSolve.jl) | 303 | 🟡 help wanted | 2026-12-25 |  |
 | [Check Float32 restart queues and backward iteration in ARKODE and IDA](https://github.com/SciML/Sundials.jl/issues/610) 💬 1 | [SciML/Sundials.jl](https://github.com/SciML/Sundials.jl) | 217 | 🟡 help wanted | 2026-12-25 |  |
 | [juliac --trim: Laplace transform execution fails on missing runtime dispatches (has_symwrapper, Base.isequal,…](https://github.com/JuliaSymbolics/Symbolics.jl/issues/2223) 💬 3 | [JuliaSymbolics/Symbolics.jl](https://github.com/JuliaSymbolics/Symbolics.jl) | 1.6k | 🟡 help wanted | 2026-12-23 |  |
-| [Testing subpackage](https://github.com/ClapeyronThermo/Clapeyron.jl/issues/714) | [ClapeyronThermo/Clapeyron.jl](https://github.com/ClapeyronThermo/Clapeyron.jl) | 307 | 🟢 beginner | 2026-12-22 |  |
-| [Add a 'BVHTree' field to 'GeoTable'](https://github.com/JuliaEarth/GeoStats.jl/issues/606) 💬 2 | [JuliaEarth/GeoStats.jl](https://github.com/JuliaEarth/GeoStats.jl) | 597 | 🟡 help wanted | 2026-12-15 | [📘 guide](https://github.com/JuliaEarth/GeoStats.jl/blob/HEAD/CONTRIBUTING.md) |
-| [EdgeAlignedGrid: 2D interface conditions are not evaluated at the interface face](https://github.com/SciML/MethodOfLines.jl/issues/773) | [SciML/MethodOfLines.jl](https://github.com/SciML/MethodOfLines.jl) | 217 | 🟡 help wanted | 2026-12-10 |  |
-| [Implement '@formula' support in 'Kriging' model](https://github.com/JuliaEarth/GeoStats.jl/issues/573) 💬 2 | [JuliaEarth/GeoStats.jl](https://github.com/JuliaEarth/GeoStats.jl) | 597 | 🟡 help wanted | 2026-12-01 | [📘 guide](https://github.com/JuliaEarth/GeoStats.jl/blob/HEAD/CONTRIBUTING.md) |
+| [Add a 'BVHTree' field to 'GeoTable'](https://github.com/JuliaEarth/GeoStats.jl/issues/606) 💬 2 | [JuliaEarth/GeoStats.jl](https://github.com/JuliaEarth/GeoStats.jl) | 598 | 🟡 help wanted | 2026-12-15 | [📘 guide](https://github.com/JuliaEarth/GeoStats.jl/blob/HEAD/CONTRIBUTING.md) |
+| [Implement '@formula' support in 'Kriging' model](https://github.com/JuliaEarth/GeoStats.jl/issues/573) 💬 2 | [JuliaEarth/GeoStats.jl](https://github.com/JuliaEarth/GeoStats.jl) | 598 | 🟡 help wanted | 2026-12-01 | [📘 guide](https://github.com/JuliaEarth/GeoStats.jl/blob/HEAD/CONTRIBUTING.md) |
 | [FR: Random sampler for 'Iterators.ProductIterator'](https://github.com/JuliaLang/julia/issues/43266) 💬 5 | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49.4k | 🟢 beginner | 2026-11-13 | 🤖 disclose AI use · [📘 guide](https://github.com/JuliaLang/julia/blob/HEAD/CONTRIBUTING.md) |
 | [Explicitly document the 'missing' behavior for all functions that handle 'missing' values](https://github.com/JuliaLang/julia/issues/45142) 💬 4 | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49.4k | 🟢 beginner | 2026-11-13 | 🤖 disclose AI use · [📘 guide](https://github.com/JuliaLang/julia/blob/HEAD/CONTRIBUTING.md) |
 | [Better error message when uuid is not present in Project.toml](https://github.com/JuliaLang/PackageCompiler.jl/issues/1033) 💬 3 | [JuliaLang/PackageCompiler.jl](https://github.com/JuliaLang/PackageCompiler.jl) | 1.6k | 🟢 beginner | 2026-11-11 |  |
@@ -47,13 +49,14 @@
 | [ComplexF32 eigen can return 'NaN' unexpectedly](https://github.com/JuliaGPU/CUDA.jl/issues/2186) 💬 2 | [JuliaGPU/CUDA.jl](https://github.com/JuliaGPU/CUDA.jl) | 1.4k | 🟡 help wanted | 2026-10-19 |  |
 | [CUSPARSE: Float16 sparse arrays fail on arithmetic of opposite transpositions](https://github.com/JuliaGPU/CUDA.jl/issues/2284) | [JuliaGPU/CUDA.jl](https://github.com/JuliaGPU/CUDA.jl) | 1.4k | 🟡 help wanted | 2026-10-19 |  |
 | [Base.stack is underperforming.](https://github.com/JuliaGPU/CUDA.jl/issues/2248) 💬 2 | [JuliaGPU/CUDA.jl](https://github.com/JuliaGPU/CUDA.jl) | 1.4k | 🟢 beginner | 2026-10-19 |  |
-| [color conversion causes error on nvidia GPU's](https://github.com/JuliaGraphics/Colors.jl/issues/587) 💬 5 | [JuliaGraphics/Colors.jl](https://github.com/JuliaGraphics/Colors.jl) | 227 | 🟡 help wanted | 2026-10-05 |  |
+| [Conjugate heat transfer, requires implementation of new temperature scalar transport equation](https://github.com/WaterLily-jl/WaterLily.jl/issues/172) 💬 15 | [WaterLily-jl/WaterLily.jl](https://github.com/WaterLily-jl/WaterLily.jl) | 864 | 🟡 help wanted | 2026-09-27 | [📘 guide](https://github.com/WaterLily-jl/WaterLily.jl/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Missing Rmath derivatives](https://github.com/EnzymeAD/Enzyme.jl/issues/1620) 💬 2 | [EnzymeAD/Enzyme.jl](https://github.com/EnzymeAD/Enzyme.jl) | 597 | 🟡 help wanted | 2026-09-14 | [📘 guide](https://github.com/EnzymeAD/Enzyme.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Can't turn off range and indexing parentheses](https://github.com/JuliaEditorSupport/JuliaFormatter.jl/issues/877) 💬 1 | [JuliaEditorSupport/JuliaFormatter.jl](https://github.com/JuliaEditorSupport/JuliaFormatter.jl) | 652 | 🟢 beginner | 2026-09-10 |  |
+| [Utilize DocumenterCodeblocks.jl in all subpackages of the ecosystem](https://github.com/JuliaDynamics/DynamicalSystems.jl/issues/270) | [JuliaDynamics/DynamicalSystems.jl](https://github.com/JuliaDynamics/DynamicalSystems.jl) | 966 | 🟢 beginner | 2026-08-18 | [📘 guide](https://github.com/JuliaDynamics/DynamicalSystems.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Functional equivalents missing for some layers](https://github.com/FluxML/Flux.jl/issues/2013) 💬 4 | [FluxML/Flux.jl](https://github.com/FluxML/Flux.jl) | 4.8k | 🟢 beginner | 2026-08-12 | [📘 guide](https://github.com/FluxML/Flux.jl/blob/HEAD/CONTRIBUTING.md) |
 | [AMR Roadmap](https://github.com/Ferrite-FEM/Ferrite.jl/issues/1456) | [Ferrite-FEM/Ferrite.jl](https://github.com/Ferrite-FEM/Ferrite.jl) | 460 | 🟡 help wanted | 2026-08-05 | [📘 guide](https://github.com/Ferrite-FEM/Ferrite.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Things Ferrite might need for good contact algorithms to be built ontop of it](https://github.com/Ferrite-FEM/Ferrite.jl/issues/1458) | [Ferrite-FEM/Ferrite.jl](https://github.com/Ferrite-FEM/Ferrite.jl) | 460 | 🟡 help wanted | 2026-08-05 | [📘 guide](https://github.com/Ferrite-FEM/Ferrite.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Solve buckling problem with BifurcationKit.jl](https://github.com/Ferrite-FEM/Ferrite.jl/issues/1091) 💬 1 | [Ferrite-FEM/Ferrite.jl](https://github.com/Ferrite-FEM/Ferrite.jl) | 460 | 🟡 help wanted | 2026-07-28 | [📘 guide](https://github.com/Ferrite-FEM/Ferrite.jl/blob/HEAD/CONTRIBUTING.md) |
 | [More refined handling of (top-level) semicolons](https://github.com/JuliaEditorSupport/JuliaFormatter.jl/issues/1239) 💬 1 | [JuliaEditorSupport/JuliaFormatter.jl](https://github.com/JuliaEditorSupport/JuliaFormatter.jl) | 652 | 🟢 beginner | 2026-07-26 |  |
+| [CI job to push automated fixes to PRs](https://github.com/JuliaDocs/Documenter.jl/issues/2229) 💬 6 | [JuliaDocs/Documenter.jl](https://github.com/JuliaDocs/Documenter.jl) | 925 | 🟢 beginner | 2026-07-23 | 🤖 disclose AI use |
 | [API for Hessian](https://github.com/EnzymeAD/Enzyme.jl/issues/1495) 💬 3 | [EnzymeAD/Enzyme.jl](https://github.com/EnzymeAD/Enzyme.jl) | 597 | 🟢 beginner | 2026-07-20 | [📘 guide](https://github.com/EnzymeAD/Enzyme.jl/blob/HEAD/CONTRIBUTING.md) |
-| [Space between unary prefix operator and operand is not removed](https://github.com/JuliaEditorSupport/JuliaFormatter.jl/issues/281) 💬 5 | [JuliaEditorSupport/JuliaFormatter.jl](https://github.com/JuliaEditorSupport/JuliaFormatter.jl) | 652 | 🟢 beginner | 2026-07-01 |  |
