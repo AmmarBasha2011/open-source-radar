@@ -1,165 +1,165 @@
 {
  "year": 2026,
- "generated_at": "2026-12-29T14:30:24+00:00",
- "issues": 2371,
- "projects": 866,
- "languages": 30,
- "median_age_days": 403,
- "older_than_year": 1209,
- "opened_last_30_days": 481,
- "replied": 540,
+ "generated_at": "2026-12-29T23:39:54+00:00",
+ "issues": 2467,
+ "projects": 905,
+ "languages": 29,
+ "median_age_days": 350,
+ "older_than_year": 1224,
+ "opened_last_30_days": 506,
+ "replied": 551,
  "ages": [
   [
    "Under a month",
-   481
+   506
   ],
   [
    "1 to 6 months",
-   449
+   476
   ],
   [
    "6 to 12 months",
-   232
+   261
   ],
   [
    "1 to 2 years",
-   257
+   262
   ],
   [
    "2 to 5 years",
-   583
+   589
   ],
   [
    "Over 5 years",
-   369
+   373
   ]
  ],
  "replies": [
   [
    "Under a month",
    10,
-   49,
-   481
+   50,
+   506
   ],
   [
    "1 to 6 months",
-   17,
-   78,
-   449
+   18,
+   84,
+   476
   ],
   [
    "6 to 12 months",
-   20,
-   47,
-   232
+   19,
+   49,
+   261
   ],
   [
    "1 to 2 years",
-   28,
-   73,
-   257
+   27,
+   72,
+   262
   ],
   [
    "2 to 5 years",
    26,
-   150,
-   583
+   154,
+   589
   ],
   [
    "Over 5 years",
-   39,
-   143,
-   369
+   38,
+   142,
+   373
   ]
  ],
  "languages_top": [
   [
    "Rust",
-   332
+   378
   ],
   [
    "Python",
-   292
+   329
   ],
   [
    "C++",
-   266
+   270
   ],
   [
    "TypeScript",
-   236
+   246
   ],
   [
    "JavaScript",
-   212
+   220
   ],
   [
    "Go",
-   211
+   204
   ],
   [
    "Java",
-   169
+   170
   ],
   [
    "C#",
-   90
+   88
   ],
   [
    "C",
-   85
+   84
   ],
   [
    "PHP",
-   63
+   65
   ]
  ],
- "languages_rest": 415,
+ "languages_rest": 413,
  "merge": [
   [
    "Under a day",
-   189
+   188
   ],
   [
    "1 to 7 days",
-   296
+   299
   ],
   [
    "1 to 4 weeks",
-   137
+   141
   ],
   [
    "Over 4 weeks",
-   21
+   24
   ]
  ],
- "busy_projects": 643,
- "week_low_merge_rate": 279,
+ "busy_projects": 652,
+ "week_low_merge_rate": 268,
  "rules": [
   [
    "Has a contributing guide",
    85,
-   733
+   767
   ],
   [
    "Says something about AI use",
    27,
-   234
+   240
   ],
   [
    "Asks for a CLA",
    15,
-   132
+   138
   ],
   [
    "Asks for a DCO sign-off",
    14,
-   123
+   125
   ],
   [
    "Restricts AI use",
    5,
-   44
+   43
   ]
  ],
  "months": [
@@ -183,10 +183,10 @@
  "daily": {
   "days": 3,
   "first_day": "2026-12-26",
-  "became_free": 369,
-  "left": 457,
-  "measured": 159,
-  "median_hours": 25
+  "became_free": 429,
+  "left": 540,
+  "measured": 199,
+  "median_hours": 14
  },
  "rules_used": {
   "pushed_within_days": 60,

@@ -1,10 +1,10 @@
 # Ruby issues
 
-**81** open issues (54 labeled for beginners) across **23** active Ruby projects.
+**75** open issues (49 labeled for beginners) across **21** active Ruby projects.
 
 [Ruby quickstart](../../languages/ruby.md) · [RSS feed](https://radar.tanbirramim.com/feeds/ruby.xml)
 
-> Updated automatically on **2026-12-29 14:30 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-29 23:39 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,12 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [parser: a 'bool' field with invalid UTF-8 makes in_tail drop the whole line](https://github.com/fluent/fluentd/issues/5879) | [fluent/fluentd](https://github.com/fluent/fluentd) | 13.7k | 🟢 beginner | 2026-12-29 | 🔏 DCO · [📘 guide](https://github.com/fluent/fluentd/blob/HEAD/CONTRIBUTING.md) |
-| [in_http: 'null' in 'cors_allow_origins' closes the connection instead of returning 403](https://github.com/fluent/fluentd/issues/5878) | [fluent/fluentd](https://github.com/fluent/fluentd) | 13.7k | 🟢 beginner | 2026-12-29 | 🔏 DCO · [📘 guide](https://github.com/fluent/fluentd/blob/HEAD/CONTRIBUTING.md) |
-| ['store_as lzma2' and 'lzo' upload an empty or broken object when the compression fails](https://github.com/fluent/fluent-plugin-s3/issues/506) | [fluent/fluent-plugin-s3](https://github.com/fluent/fluent-plugin-s3) | 322 | 🟢 beginner | 2026-12-29 |  |
-| ['in_kafka' ignores '@log_level' for warnings about messages, such as 'parser error'](https://github.com/fluent/fluent-plugin-kafka/issues/661) | [fluent/fluent-plugin-kafka](https://github.com/fluent/fluent-plugin-kafka) | 308 | 🟢 beginner | 2026-12-29 |  |
-| ['rdkafka' and 'kafka_buffered' cannot send any message when '&lt;buffer&gt;' has 'compress gzip'](https://github.com/fluent/fluent-plugin-kafka/issues/660) | [fluent/fluent-plugin-kafka](https://github.com/fluent/fluent-plugin-kafka) | 308 | 🟢 beginner | 2026-12-29 |  |
-| [Test, improve and document the dev data population script](https://github.com/WikiEducationFoundation/WikiEduDashboard/issues/1468) 💬 38 | [WikiEducationFoundation/WikiEduDashboard](https://github.com/WikiEducationFoundation/WikiEduDashboard) | 437 | 🟢 beginner | 2026-12-28 | 📄 AI policy · [📘 guide](https://github.com/WikiEducationFoundation/WikiEduDashboard/blob/HEAD/CONTRIBUTING.md) |
+| [Add POORIA programming language support](https://github.com/github-linguist/linguist/issues/8453) | [github-linguist/linguist](https://github.com/github-linguist/linguist) | 13.9k | 🟢 beginner | 2026-12-29 | [📘 guide](https://github.com/github-linguist/linguist/blob/HEAD/CONTRIBUTING.md) |
 | [Upgrade rubocop-capybara to 3.x (#7256) and decide the future of .rubocop.yml](https://github.com/rubyforgood/casa/issues/7276) 💬 1 | [rubyforgood/casa](https://github.com/rubyforgood/casa) | 388 | 🟢 beginner | 2026-12-28 | [📘 guide](https://github.com/rubyforgood/casa/blob/HEAD/CONTRIBUTING.md) |
 | [Gollum docs not hosted by Gollum](https://github.com/gollum/gollum/issues/1599) 💬 21 | [gollum/gollum](https://github.com/gollum/gollum) | 14.4k | 🟡 help wanted | 2026-12-26 | [📘 guide](https://github.com/gollum/gollum/blob/HEAD/CONTRIBUTING.md) |
 | [Faraday Adapter Parallel Requests On Multiple Domains / Connections](https://github.com/lostisland/faraday/issues/805) 💬 6 | [lostisland/faraday](https://github.com/lostisland/faraday) | 6k | 🟡 help wanted | 2026-12-22 | 📄 AI policy · [📘 guide](https://github.com/lostisland/faraday/blob/HEAD/.github/CONTRIBUTING.md) |
@@ -57,8 +52,6 @@
 | [Add Qalun data](https://github.com/TarteelAI/quranic-universal-library/issues/245) 💬 1 | [TarteelAI/quranic-universal-library](https://github.com/TarteelAI/quranic-universal-library) | 1.2k | 🟡 help wanted | 2026-11-01 |  |
 | [Add Qumbul data](https://github.com/TarteelAI/quranic-universal-library/issues/246) | [TarteelAI/quranic-universal-library](https://github.com/TarteelAI/quranic-universal-library) | 1.2k | 🟡 help wanted | 2026-11-01 |  |
 | [Add Alsosi qirat data](https://github.com/TarteelAI/quranic-universal-library/issues/247) | [TarteelAI/quranic-universal-library](https://github.com/TarteelAI/quranic-universal-library) | 1.2k | 🟡 help wanted | 2026-11-01 |  |
-| [create standard court orders on a per organization basis](https://github.com/rubyforgood/casa/issues/5781) 💬 7 | [rubyforgood/casa](https://github.com/rubyforgood/casa) | 388 | 🟡 help wanted | 2026-11-01 | [📘 guide](https://github.com/rubyforgood/casa/blob/HEAD/CONTRIBUTING.md) |
-| [Production R14 (Memory quota exceeded) on web dyno: ideas to fix](https://github.com/rubyforgood/casa/issues/7218) 💬 1 | [rubyforgood/casa](https://github.com/rubyforgood/casa) | 388 | 🟡 help wanted | 2026-11-01 | [📘 guide](https://github.com/rubyforgood/casa/blob/HEAD/CONTRIBUTING.md) |
 | [Replace uses of "dropdown" with respective ViewComponent](https://github.com/rubyforgood/casa/issues/5845) 💬 7 | [rubyforgood/casa](https://github.com/rubyforgood/casa) | 388 | 🟡 help wanted | 2026-10-31 | [📘 guide](https://github.com/rubyforgood/casa/blob/HEAD/CONTRIBUTING.md) |
 | [Mobile View for Admin Dashboard](https://github.com/rubyforgood/casa/issues/6454) 💬 14 | [rubyforgood/casa](https://github.com/rubyforgood/casa) | 388 | 🟢 beginner | 2026-10-31 | [📘 guide](https://github.com/rubyforgood/casa/blob/HEAD/CONTRIBUTING.md) |
 | [Dashboard RSS feed is accidentally password protected now](https://github.com/rubygems/rubygems.org/issues/3816) 💬 5 | [rubygems/rubygems.org](https://github.com/rubygems/rubygems.org) | 2.4k | 🟢 beginner | 2026-10-25 | [📘 guide](https://github.com/rubygems/rubygems.org/blob/HEAD/CONTRIBUTING.md) |
@@ -67,6 +60,7 @@
 | [Convert campaign /programs tab to React](https://github.com/WikiEducationFoundation/WikiEduDashboard/issues/1869) 💬 6 | [WikiEducationFoundation/WikiEduDashboard](https://github.com/WikiEducationFoundation/WikiEduDashboard) | 437 | 🟡 help wanted | 2026-10-13 | 📄 AI policy · [📘 guide](https://github.com/WikiEducationFoundation/WikiEduDashboard/blob/HEAD/CONTRIBUTING.md) |
 | [Convert Campaign overview page to React](https://github.com/WikiEducationFoundation/WikiEduDashboard/issues/1756) 💬 2 | [WikiEducationFoundation/WikiEduDashboard](https://github.com/WikiEducationFoundation/WikiEduDashboard) | 437 | 🟡 help wanted | 2026-10-12 | 📄 AI policy · [📘 guide](https://github.com/WikiEducationFoundation/WikiEduDashboard/blob/HEAD/CONTRIBUTING.md) |
 | [Thread::Backtrace::Location#label for top-level blocks includes filename instead of &lt;main&gt;](https://github.com/jruby/jruby/issues/5166) 💬 5 | [jruby/jruby](https://github.com/jruby/jruby) | 3.9k | 🟢 beginner | 2026-10-10 | ⚠️ AI restricted · [📘 guide](https://github.com/jruby/jruby/blob/HEAD/CONTRIBUTING.md) |
+| [Add table of contents](https://github.com/urvin-compliance/caracal/issues/24) 💬 10 | [urvin-compliance/caracal](https://github.com/urvin-compliance/caracal) | 331 | 🟡 help wanted | 2026-10-07 |  |
 | [Canceling comment edit triggers a JS exception and doesn't cancel](https://github.com/lobsters/lobsters/issues/2215) 💬 2 | [lobsters/lobsters](https://github.com/lobsters/lobsters) | 4.9k | 🟢 beginner | 2026-10-05 | ⚠️ AI restricted · [📘 guide](https://github.com/lobsters/lobsters/blob/HEAD/CONTRIBUTING.md) |
 | [Add support for Salam](https://github.com/github-linguist/linguist/issues/8206) 💬 3 | [github-linguist/linguist](https://github.com/github-linguist/linguist) | 13.9k | 🟢 beginner | 2026-09-25 | [📘 guide](https://github.com/github-linguist/linguist/blob/HEAD/CONTRIBUTING.md) |
 | [Normalize and provide automatic metadata for arXiv links](https://github.com/lobsters/lobsters/issues/1165) 💬 5 | [lobsters/lobsters](https://github.com/lobsters/lobsters) | 4.9k | 🟢 beginner | 2026-09-18 | ⚠️ AI restricted · [📘 guide](https://github.com/lobsters/lobsters/blob/HEAD/CONTRIBUTING.md) |

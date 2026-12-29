@@ -1,10 +1,10 @@
 # Jupyter Notebook issues
 
-**10** open issues (7 labeled for beginners) across **7** active Jupyter Notebook projects.
+**9** open issues (7 labeled for beginners) across **6** active Jupyter Notebook projects.
 
 [Jupyter Notebook quickstart](../../languages/jupyter.md) · [RSS feed](https://radar.tanbirramim.com/feeds/jupyter.xml)
 
-> Updated automatically on **2026-12-29 14:30 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-29 23:39 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,7 +12,6 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [JN 7.0.2 Hotkey for copying cells from one notebook to another is not working](https://github.com/jupyter/notebook/issues/7019) 💬 14 | [jupyter/notebook](https://github.com/jupyter/notebook) | 13.5k | 🟡 help wanted | 2026-12-28 | [📘 guide](https://github.com/jupyter/notebook/blob/HEAD/CONTRIBUTING.md) |
 | [为前 10 章补充每章 3 道自测思考题与参考答案](https://github.com/l0K1ngg/how-to-train-your-gpt-zh/issues/6) | [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) | 838 | 🟢 beginner | 2026-12-28 | [📘 guide](https://github.com/l0K1ngg/how-to-train-your-gpt-zh/blob/HEAD/CONTRIBUTING.md) |
 | [补充更多中文小语料训练案例（古诗、小说、中文代码注释等）](https://github.com/l0K1ngg/how-to-train-your-gpt-zh/issues/5) | [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) | 838 | 🟢 beginner | 2026-12-28 | [📘 guide](https://github.com/l0K1ngg/how-to-train-your-gpt-zh/blob/HEAD/CONTRIBUTING.md) |
 | [为核心章节补充张量形状变化的 Mermaid 流程图](https://github.com/l0K1ngg/how-to-train-your-gpt-zh/issues/4) | [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) | 838 | 🟢 beginner | 2026-12-28 | [📘 guide](https://github.com/l0K1ngg/how-to-train-your-gpt-zh/blob/HEAD/CONTRIBUTING.md) |

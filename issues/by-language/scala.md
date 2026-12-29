@@ -1,10 +1,10 @@
 # Scala issues
 
-**39** open issues (24 labeled for beginners) across **15** active Scala projects.
+**38** open issues (23 labeled for beginners) across **15** active Scala projects.
 
 [Scala quickstart](../../languages/scala.md) · [RSS feed](https://radar.tanbirramim.com/feeds/scala.xml)
 
-> Updated automatically on **2026-12-29 14:30 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-29 23:39 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,16 +12,15 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [\[GOOD FIRST ISSUE\] Add promptCache to the Java facade's JCompletionOptions](https://github.com/llm4s/llm4s/issues/4568) | [llm4s/llm4s](https://github.com/llm4s/llm4s) | 302 | 🟢 beginner | 2026-12-29 | 🔏 DCO · [📘 guide](https://github.com/llm4s/llm4s/blob/HEAD/CONTRIBUTING.md) |
-| [\[GOOD FIRST ISSUE\] Add AgentStreams.toFlux to llm4s-reactor: a Java agent turn as a Flux](https://github.com/llm4s/llm4s/issues/4566) | [llm4s/llm4s](https://github.com/llm4s/llm4s) | 302 | 🟢 beginner | 2026-12-29 | 🔏 DCO · [📘 guide](https://github.com/llm4s/llm4s/blob/HEAD/CONTRIBUTING.md) |
-| [\[GOOD FIRST ISSUE\] Let ScriptedLLMClient script a reply cut by the output limit, and the model's thinking](https://github.com/llm4s/llm4s/issues/4565) | [llm4s/llm4s](https://github.com/llm4s/llm4s) | 302 | 🟢 beginner | 2026-12-29 | 🔏 DCO · [📘 guide](https://github.com/llm4s/llm4s/blob/HEAD/CONTRIBUTING.md) |
+| [\[GOOD FIRST ISSUE\] Add AgentStreams.toFlux to llm4s-reactor: a Java agent turn as a Flux](https://github.com/llm4s/llm4s/issues/4566) 💬 1 | [llm4s/llm4s](https://github.com/llm4s/llm4s) | 302 | 🟢 beginner | 2026-12-29 | 🔏 DCO · [📘 guide](https://github.com/llm4s/llm4s/blob/HEAD/CONTRIBUTING.md) |
+| [\[GOOD FIRST ISSUE\] Let ScriptedLLMClient script a reply cut by the output limit, and the model's thinking](https://github.com/llm4s/llm4s/issues/4565) 💬 1 | [llm4s/llm4s](https://github.com/llm4s/llm4s) | 302 | 🟢 beginner | 2026-12-29 | 🔏 DCO · [📘 guide](https://github.com/llm4s/llm4s/blob/HEAD/CONTRIBUTING.md) |
+| [\[GOOD FIRST ISSUE\] Add promptCache to the Java facade's JCompletionOptions](https://github.com/llm4s/llm4s/issues/4568) 💬 1 | [llm4s/llm4s](https://github.com/llm4s/llm4s) | 302 | 🟢 beginner | 2026-12-29 | 🔏 DCO · [📘 guide](https://github.com/llm4s/llm4s/blob/HEAD/CONTRIBUTING.md) |
 | [\[GOOD FIRST ISSUE\] Add completeStructured to LLMClientIO, LLMClientZ and LLMClientPekko](https://github.com/llm4s/llm4s/issues/4564) | [llm4s/llm4s](https://github.com/llm4s/llm4s) | 302 | 🟢 beginner | 2026-12-29 | 🔏 DCO · [📘 guide](https://github.com/llm4s/llm4s/blob/HEAD/CONTRIBUTING.md) |
 | [\[GOOD FIRST ISSUE\] Add a name pattern to list_directory, so a model can list only the files it is looking for](https://github.com/llm4s/llm4s/issues/4563) | [llm4s/llm4s](https://github.com/llm4s/llm4s) | 302 | 🟢 beginner | 2026-12-29 | 🔏 DCO · [📘 guide](https://github.com/llm4s/llm4s/blob/HEAD/CONTRIBUTING.md) |
 | [\[GOOD FIRST ISSUE\] Add an IBAN type to the PII guardrails, checked by its mod-97 check digits](https://github.com/llm4s/llm4s/issues/4562) | [llm4s/llm4s](https://github.com/llm4s/llm4s) | 302 | 🟢 beginner | 2026-12-29 | 🔏 DCO · [📘 guide](https://github.com/llm4s/llm4s/blob/HEAD/CONTRIBUTING.md) |
 | [\[GOOD FIRST ISSUE\] Add SchedulerConfigLoader: read RunScheduler's settings from llm4s.agent.scheduler](https://github.com/llm4s/llm4s/issues/4560) | [llm4s/llm4s](https://github.com/llm4s/llm4s) | 302 | 🟢 beginner | 2026-12-29 | 🔏 DCO · [📘 guide](https://github.com/llm4s/llm4s/blob/HEAD/CONTRIBUTING.md) |
 | [\[GOOD FIRST ISSUE\] Let application.conf set the search tools' timeout, and DuckDuckGo's maxResults and safeSe…](https://github.com/llm4s/llm4s/issues/4559) | [llm4s/llm4s](https://github.com/llm4s/llm4s) | 302 | 🟢 beginner | 2026-12-29 | 🔏 DCO · [📘 guide](https://github.com/llm4s/llm4s/blob/HEAD/CONTRIBUTING.md) |
 | [\[GOOD FIRST ISSUE\] Add HNSW m and efConstruction settings to the Redis vector store](https://github.com/llm4s/llm4s/issues/4558) | [llm4s/llm4s](https://github.com/llm4s/llm4s) | 302 | 🟢 beginner | 2026-12-29 | 🔏 DCO · [📘 guide](https://github.com/llm4s/llm4s/blob/HEAD/CONTRIBUTING.md) |
-| [\[GOOD FIRST ISSUE\] Add root-relative glob exclusions to DirectoryLoader (withExcludePatterns)](https://github.com/llm4s/llm4s/issues/4557) | [llm4s/llm4s](https://github.com/llm4s/llm4s) | 302 | 🟢 beginner | 2026-12-29 | 🔏 DCO · [📘 guide](https://github.com/llm4s/llm4s/blob/HEAD/CONTRIBUTING.md) |
 | [\[GOOD FIRST ISSUE\] Add Mermaid and Graphviz DOT export to the knowledge graph (Graph.toMermaid, Graph.toDot)](https://github.com/llm4s/llm4s/issues/4555) | [llm4s/llm4s](https://github.com/llm4s/llm4s) | 302 | 🟢 beginner | 2026-12-29 | 🔏 DCO · [📘 guide](https://github.com/llm4s/llm4s/blob/HEAD/CONTRIBUTING.md) |
 | [\[FEATURE\] Support http bearer token authentication](https://github.com/apache/kyuubi/issues/6590) 💬 1 | [apache/kyuubi](https://github.com/apache/kyuubi) | 2.4k | 🟢 beginner | 2026-12-25 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/apache/kyuubi/blob/HEAD/CONTRIBUTING.md) |
 | [Http: Make PredefinedFromEntityUnmarshallers bail-out after certain nr of bytes read-in](https://github.com/akka/akka-http/issues/143) 💬 10 | [akka/akka-http](https://github.com/akka/akka-http) | 1.4k | 🟡 help wanted | 2026-12-22 | ✍️ CLA · [📘 guide](https://github.com/akka/akka-http/blob/HEAD/CONTRIBUTING.md) |
@@ -31,6 +30,7 @@
 | [Recorder: Record WebSocket Upgrade requests as ws.connect](https://github.com/gatling/gatling/issues/3595) 💬 1 | [gatling/gatling](https://github.com/gatling/gatling) | 7k | 🟡 help wanted | 2026-12-06 | [📘 guide](https://github.com/gatling/gatling/blob/HEAD/CONTRIBUTING.md) |
 | [perf: let a partial aggregate skip aggregation when it computes AVG](https://github.com/apache/datafusion-comet/issues/7791) 💬 2 | [apache/datafusion-comet](https://github.com/apache/datafusion-comet) | 1.3k | 🟡 help wanted | 2026-12-02 | ✍️ CLA · [📘 guide](https://github.com/apache/datafusion-comet/blob/HEAD/CONTRIBUTING.md) |
 | [perf: measure whether exporting the output schema with every native batch matters outside microbenchmarks](https://github.com/apache/datafusion-comet/issues/7790) 💬 1 | [apache/datafusion-comet](https://github.com/apache/datafusion-comet) | 1.3k | 🟡 help wanted | 2026-12-01 | ✍️ CLA · [📘 guide](https://github.com/apache/datafusion-comet/blob/HEAD/CONTRIBUTING.md) |
+| [Semantic conventions: generate semantic events](https://github.com/typelevel/otel4s/issues/1285) 💬 1 | [typelevel/otel4s](https://github.com/typelevel/otel4s) | 216 | 🟢 beginner | 2026-11-19 |  |
 | [Automate version discovery for bundled tools / tool modules](https://github.com/com-lihaoyi/mill/issues/7844) | [com-lihaoyi/mill](https://github.com/com-lihaoyi/mill) | 2.8k | 🟡 help wanted | 2026-11-12 |  |
 | [Update documentation about Apache as a FrontEnd server](https://github.com/playframework/playframework/issues/5523) 💬 5 | [playframework/playframework](https://github.com/playframework/playframework) | 12.6k | 🟡 help wanted | 2026-11-09 |  |
 | [Add refreshAfterWrite operation to caching API](https://github.com/akka/akka-http/issues/1537) 💬 1 | [akka/akka-http](https://github.com/akka/akka-http) | 1.4k | 🟡 help wanted | 2026-11-09 | ✍️ CLA · [📘 guide](https://github.com/akka/akka-http/blob/HEAD/CONTRIBUTING.md) |
@@ -50,4 +50,3 @@
 | [Add chicken-bit support to BOOM](https://github.com/riscv-boom/riscv-boom/issues/36) 💬 5 | [riscv-boom/riscv-boom](https://github.com/riscv-boom/riscv-boom) | 2.3k | 🟢 beginner | 2026-08-03 |  |
 | [\[FEATURE\] Interval analysis to improve a..b](https://github.com/apalache-mc/apalache/issues/446) | [apalache-mc/apalache](https://github.com/apalache-mc/apalache) | 670 | 🟡 help wanted | 2026-08-02 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/apalache-mc/apalache/blob/HEAD/CONTRIBUTING.md) |
 | [\[FEATURE\] Detect uninitialized 'CONSTANT's in the 'ConfigurationPass'](https://github.com/apalache-mc/apalache/issues/1274) | [apalache-mc/apalache](https://github.com/apalache-mc/apalache) | 670 | 🟢 beginner | 2026-08-02 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/apalache-mc/apalache/blob/HEAD/CONTRIBUTING.md) |
-| [ScalaSQL support](https://github.com/Iltotore/iron/issues/375) | [Iltotore/iron](https://github.com/Iltotore/iron) | 563 | 🟢 beginner | 2026-07-06 | [📘 guide](https://github.com/Iltotore/iron/blob/HEAD/CONTRIBUTING.md) |
