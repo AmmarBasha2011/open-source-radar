@@ -2,7 +2,7 @@
 
 **22** open issues (7 labeled for beginners) across **9** projects tagged with topics like `accessibility`, `a11y`, `wcag`, `aria`, `screen-reader`, `screenreader`.
 
-> Updated automatically on **2026-12-30 13:47 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-30 23:43 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -25,8 +25,8 @@
 | [Replace WCAG criteria cited from memory with the official texts](https://github.com/ckryptickunal/OpenDesigner/issues/6) | [ckryptickunal/OpenDesigner](https://github.com/ckryptickunal/OpenDesigner) | 257 | 🟢 beginner | 2026-09-23 | [📘 guide](https://github.com/ckryptickunal/OpenDesigner/blob/HEAD/CONTRIBUTING.md) |
 | [Find a primary source for the 16px input font size rule on iOS Safari](https://github.com/ckryptickunal/OpenDesigner/issues/5) | [ckryptickunal/OpenDesigner](https://github.com/ckryptickunal/OpenDesigner) | 257 | 🟢 beginner | 2026-09-23 | [📘 guide](https://github.com/ckryptickunal/OpenDesigner/blob/HEAD/CONTRIBUTING.md) |
 | [Verify Spectrum 2 color, type and spacing guidance against the live docs](https://github.com/ckryptickunal/OpenDesigner/issues/1) | [ckryptickunal/OpenDesigner](https://github.com/ckryptickunal/OpenDesigner) | 257 | 🟢 beginner | 2026-09-23 | [📘 guide](https://github.com/ckryptickunal/OpenDesigner/blob/HEAD/CONTRIBUTING.md) |
-| [Adjust CE Bomb for wide screen, add documentation](https://github.com/Fate-Grand-Automata/FGA/issues/998) 💬 33 | [Fate-Grand-Automata/FGA](https://github.com/Fate-Grand-Automata/FGA) | 2.5k | 🟡 help wanted | 2026-09-08 | [📘 guide](https://github.com/Fate-Grand-Automata/FGA/blob/HEAD/CONTRIBUTING.md) |
-| [Shuffle if ther's no effective buster card](https://github.com/Fate-Grand-Automata/FGA/issues/864) | [Fate-Grand-Automata/FGA](https://github.com/Fate-Grand-Automata/FGA) | 2.5k | 🟢 beginner | 2026-09-08 | [📘 guide](https://github.com/Fate-Grand-Automata/FGA/blob/HEAD/CONTRIBUTING.md) |
+| [Adjust CE Bomb for wide screen, add documentation](https://github.com/Fate-Grand-Automata/FGA/issues/998) 💬 33 | [Fate-Grand-Automata/FGA](https://github.com/Fate-Grand-Automata/FGA) | 2.6k | 🟡 help wanted | 2026-09-08 | [📘 guide](https://github.com/Fate-Grand-Automata/FGA/blob/HEAD/CONTRIBUTING.md) |
+| [Shuffle if ther's no effective buster card](https://github.com/Fate-Grand-Automata/FGA/issues/864) | [Fate-Grand-Automata/FGA](https://github.com/Fate-Grand-Automata/FGA) | 2.6k | 🟢 beginner | 2026-09-08 | [📘 guide](https://github.com/Fate-Grand-Automata/FGA/blob/HEAD/CONTRIBUTING.md) |
 | [Tamil Table \[ta-ta-g1.ctb\] : Dots 5 and 6 (which represent the Tamil letter 'ன') are being erroneously insert…](https://github.com/liblouis/liblouis/issues/2087) 💬 1 | [liblouis/liblouis](https://github.com/liblouis/liblouis) | 365 | 🟡 help wanted | 2026-09-01 | 🤖 disclose AI use · [📘 guide](https://github.com/liblouis/liblouis/blob/HEAD/CONTRIBUTING.md) |
 | [Turn Dark Reader into what's supposed to be.](https://github.com/darkreader/darkreader/issues/6032) 💬 16 | [darkreader/darkreader](https://github.com/darkreader/darkreader) | 22.7k | 🟡 help wanted | 2026-08-18 | [📘 guide](https://github.com/darkreader/darkreader/blob/HEAD/CONTRIBUTING.md) |
 | [Tooling: Speed up test runs](https://github.com/Esri/calcite-design-system/issues/2877) 💬 4 | [Esri/calcite-design-system](https://github.com/Esri/calcite-design-system) | 394 | 🟡 help wanted | 2026-07-28 | [📘 guide](https://github.com/Esri/calcite-design-system/blob/HEAD/CONTRIBUTING.md) |

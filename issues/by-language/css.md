@@ -1,10 +1,10 @@
 # CSS issues
 
-**8** open issues (6 labeled for beginners) across **2** active CSS projects.
+**7** open issues (5 labeled for beginners) across **2** active CSS projects.
 
 [CSS quickstart](../../languages/html-css.md) · [RSS feed](https://radar.tanbirramim.com/feeds/css.xml)
 
-> Updated automatically on **2026-12-30 13:47 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-30 23:43 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -17,6 +17,5 @@
 | [\[ICON REQUEST\]: Power Pages](https://github.com/devicons/devicon/issues/1791) 💬 1 | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-12-25 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |
 | [\[ICON REQUEST\]: FastAPI New Icon](https://github.com/devicons/devicon/issues/2130) | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |
 | [\[ICON REQUEST\]: Fork](https://github.com/devicons/devicon/issues/2142) | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |
-| [\[ICON REQUEST\]: HyperF framework](https://github.com/devicons/devicon/issues/2284) | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |
 | [Cannot run "Pick and Place with MoveIt Task Constructor" tutorial with provided docker image](https://github.com/moveit/moveit2_tutorials/issues/806) 💬 3 | [moveit/moveit2_tutorials](https://github.com/moveit/moveit2_tutorials) | 393 | 🟡 help wanted | 2026-08-31 |  |
 | [MTC demo.launch.py fails: "Could not find parameter robot_description_semantic and did not receive robot_desc…](https://github.com/moveit/moveit2_tutorials/issues/713) 💬 2 | [moveit/moveit2_tutorials](https://github.com/moveit/moveit2_tutorials) | 393 | 🟡 help wanted | 2026-08-31 |  |

@@ -1,10 +1,10 @@
 # Julia issues
 
-**43** open issues (26 labeled for beginners) across **12** active Julia projects.
+**45** open issues (27 labeled for beginners) across **13** active Julia projects.
 
 [Julia quickstart](../../languages/julia.md) · [RSS feed](https://radar.tanbirramim.com/feeds/julia.xml)
 
-> Updated automatically on **2026-12-30 13:47 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-30 23:43 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -20,6 +20,8 @@
 | [Preserve concrete symbolic phase result types in derivative rules](https://github.com/JuliaSymbolics/Symbolics.jl/issues/2288) | [JuliaSymbolics/Symbolics.jl](https://github.com/JuliaSymbolics/Symbolics.jl) | 1.5k | 🟢 beginner | 2026-12-29 |  |
 | [Preserve BigFloat precision through second-order cispi expansion](https://github.com/JuliaSymbolics/Symbolics.jl/issues/2287) | [JuliaSymbolics/Symbolics.jl](https://github.com/JuliaSymbolics/Symbolics.jl) | 1.5k | 🟢 beginner | 2026-12-29 |  |
 | [juliac --trim: Laplace transform execution fails on missing runtime dispatches (has_symwrapper, Base.isequal,…](https://github.com/JuliaSymbolics/Symbolics.jl/issues/2223) 💬 3 | [JuliaSymbolics/Symbolics.jl](https://github.com/JuliaSymbolics/Symbolics.jl) | 1.5k | 🟡 help wanted | 2026-12-29 |  |
+| [\[SDE\] save_noise keyword defaults to false and ignores saveat](https://github.com/SciML/OrdinaryDiffEq.jl/issues/3169) 💬 1 | [SciML/OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) | 707 | 🟡 help wanted | 2026-12-29 | [📘 guide](https://github.com/SciML/OrdinaryDiffEq.jl/blob/HEAD/CONTRIBUTING.md) |
+| ['tstops' doesn't work probably when tspan tupel is given as integers](https://github.com/SciML/OrdinaryDiffEq.jl/issues/2189) 💬 4 | [SciML/OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) | 707 | 🟢 beginner | 2026-12-29 | [📘 guide](https://github.com/SciML/OrdinaryDiffEq.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Reduce precompile, load time, and TTFX for documented Sundials workflows](https://github.com/SciML/Sundials.jl/issues/642) 💬 1 | [SciML/Sundials.jl](https://github.com/SciML/Sundials.jl) | 217 | 🟡 help wanted | 2026-12-29 |  |
 | [Check the rounded time before inserting a stop into a Float32 CVODE queue](https://github.com/SciML/Sundials.jl/issues/611) 💬 1 | [SciML/Sundials.jl](https://github.com/SciML/Sundials.jl) | 217 | 🟢 beginner | 2026-12-29 |  |
 | [Check Float32 restart queues and backward iteration in ARKODE and IDA](https://github.com/SciML/Sundials.jl/issues/610) 💬 1 | [SciML/Sundials.jl](https://github.com/SciML/Sundials.jl) | 217 | 🟡 help wanted | 2026-12-29 |  |
